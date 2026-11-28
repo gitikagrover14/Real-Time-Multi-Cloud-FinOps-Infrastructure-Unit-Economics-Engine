@@ -1,0 +1,9 @@
+assumption_id,meaning,unit,status,how_to_establish,safety_note
+on_demand_unit_rate,Rate for the same provider/service/unit and comparable workload,USD per pricing unit,NEEDS_INPUT,Actual rate card or justified synthetic case assumption,Do not treat ListCost as a verified market price
+reservation_rate,Reservation price for same workload and term,USD per period,NEEDS_INPUT,Provider offer or illustrative discount explicitly disclosed,Do not add amortized EffectiveCost to cash Purchase BilledCost
+reservation_term,Commitment duration,months,NEEDS_INPUT,Contract or assumption,Existing AWS example includes a 365-day commitment
+reservation_coverage,Share of eligible demand assigned to reserved commitment,0..1,NEEDS_INPUT,Model design,Assess underuse and overage separately
+scenario_demand_multiplier,Demand versus observed baseline,multiplier,NEEDS_INPUT,Hypothetical scenario,No observed utilization or auto-scaling telemetry in CSV
+minimum_capacity,Capacity floor under scale-down,units,NEEDS_INPUT,Workload and SLA requirements,Cannot infer real CPU/RAM capacity from PricingQuantity
+scaling_cost_elasticity,Fraction of baseline spend assumed variable with load,0..1,NEEDS_INPUT,Workload classification,Apply only to demonstrably scalable usage costs
+fixed_commitment_cost,Contract cost that does not change with utilization,USD per period,NEEDS_INPUT,Finance/contract terms,Keep unused commitment cost visible

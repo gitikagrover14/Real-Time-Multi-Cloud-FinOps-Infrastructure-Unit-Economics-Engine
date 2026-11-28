@@ -1,0 +1,3 @@
+ProviderName,CommitmentDiscountId,PurchaseRows,UsageRows,FirstObservedChargeDate,LastObservedChargeDate,PurchaseBilledCost_USD,CoveredUsedEffectiveCost_USD,UnusedEffectiveCost_USD,OtherUsageEffectiveCost_USD
+AWS,arn:aws:savingsplans::100000000101:savingsplan/00000000-0000-4000-8000-00000000sp01,1,958,2026-07-01,2026-09-30,149650.00,33803.00,3917.00,0.00
+Microsoft,/providers/Microsoft.Capacity/reservationOrders/00000000-0000-0000-0000-00000000r001/reservations/00000000-0000-0000-0000-00000000r002,3,276,2026-07-01,2026-09-30,3069.00,3069.00,0.00,0.00

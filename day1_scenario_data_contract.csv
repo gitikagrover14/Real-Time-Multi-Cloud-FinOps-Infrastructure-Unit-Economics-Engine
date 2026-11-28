@@ -1,0 +1,21 @@
+Field or Measure,Input Source,Grain,Role for Week 3,Validation / Interpretation
+ChargeDate,ChargePeriodStart date (first 10 chars),Day,Align historical usage and demand forecasts,UTC boundary; 92 distinct days
+ProviderName,FOCUS source,Provider,Keep AWS Azure Google comparisons separate,Do not interpret provider totals as like-for-like rates
+ServiceCategory / ServiceName,FOCUS source,Provider and service,Define workload/service eligibility,Compare same provider/service and SKU-equivalent workload
+ChargeCategory,FOCUS source,Billing row,Separate Usage Purchase Tax Credit Adjustment,Purchase BilledCost differs from amortized usage EffectiveCost
+ChargeFrequency,FOCUS source,Billing row,Separate usage-based versus recurring expenses,Recurring is not automatically fixed capacity
+ListCost,FOCUS source,Billing row,Illustrative list-price cost reference,Not verified market on-demand tariff
+ContractedCost,FOCUS source,Billing row,Original contracted cost amount,In synthetic file equals ListCost everywhere
+BilledCost,FOCUS source,Billing row,Cash invoice cost baseline,Includes one-year AWS upfront in Purchase rows
+EffectiveCost,FOCUS source,Billing row,Allocated usage period cost for comparison,Do not add purchase cash on top of amortized usage cost
+PricingQuantity,FOCUS source,Provider service and unit,Potential quantity driver for future scenarios,Sum only within homogeneous PricingUnit
+PricingUnit,FOCUS source,Provider service unit,Protect per-unit denominator integrity,USD/hour cannot be pooled with USD/GB
+ResourceId,FOCUS source,Cloud resource ID,Resource-granular eligibility only when populated,333 blank rows do not imply orphaned assets
+CommitmentDiscountId,FOCUS source,Commitment,Group observed purchase used and unused charge entries,AWS and Azure IDs; Google simplified credits do not populate
+CommitmentDiscountStatus,FOCUS source,Billing row,Determine used versus unused commitment recognition,Used and Unused are part of EffectiveCost
+x_Credits,FOCUS source,Google rows,Synthetic contextual credit adjustment,Not an actual Google provider credit export schema
+Tags,FOCUS source,Billing row,Future workload and ownership mapping,10 blank tags from non-usage charges
+Daily Orders,northwind_orders_2026-q3.csv,Daily,Optional unit-economics context,Aggregate billing to day before joining
+Forecast demand,Gitika forecast output (future),Day or Month,Drive scaling scenario demand multipliers,Not yet provided; must document unit and horizon
+Reservation quote,Not present,Provider service and contract,Compare reserved-vs-on-demand counterfactual,NEEDS_INPUT actual quote or explicit illustrative parameters
+Utilization and SLA,Not present,Resource and time,Define safe dynamic scaling,NEEDS_INPUT; costs alone cannot infer safe capacity reduction

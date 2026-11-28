@@ -1,0 +1,11 @@
+ProviderName,ChargeCategory,billing_rows,resource_missing_rows,ListCost_USD,ContractedCost_USD,BilledCost_USD,EffectiveCost_USD,UsedEffectiveCost_USD,UnusedEffectiveCost_USD
+AWS,Credit,1,1,-2500.00,-2500.00,-2500.00,-2500.00,0.00,0.00
+AWS,Purchase,1,0,149650.00,149650.00,149650.00,0.00,0.00,0.00
+AWS,Tax,3,3,14767.07,14767.07,14767.07,14767.07,0.00,0.00
+AWS,Usage,2670,47,136073.00,136073.00,89123.00,126843.00,33803.00,3917.00
+Google Cloud,Tax,3,3,2264.00,2264.00,2264.00,2264.00,0.00,0.00
+Google Cloud,Usage,828,184,43085.27,43085.27,43085.27,36223.91,0.00,0.00
+Microsoft,Adjustment,1,0,-312.40,-312.40,-312.40,-312.40,0.00,0.00
+Microsoft,Purchase,3,0,3069.00,3069.00,3069.00,0.00,0.00,0.00
+Microsoft,Tax,3,3,2134.67,2134.67,2134.67,2134.67,0.00,0.00
+Microsoft,Usage,920,92,36484.90,36484.90,31398.22,34467.22,3069.00,0.00

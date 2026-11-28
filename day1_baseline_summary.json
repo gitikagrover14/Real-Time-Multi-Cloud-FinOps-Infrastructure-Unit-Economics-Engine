@@ -1,0 +1,87 @@
+{
+  "task": "Week 3 Day 1 - scenario baseline and feasibility",
+  "status": "LOCAL_SOURCE_DATA_VALIDATED; SCENARIOS_NOT_YET_SIMULATED",
+  "source": {
+    "cleaned_path": "focus_cleaned_2026-q3.csv",
+    "cleaned_sha256": "c32627c2e75fcc1f8e5508f56c4683c7a4f1c14024c3500303f3ff571ed1f0e2",
+    "original_path": "focus_exercise_2026-q3.csv",
+    "original_sha256": "4ffabf3c733316096f496d3c9b19047d6ed5bf62a2cc3413be227f08dfc6265c",
+    "third_party_dataset": "The FinOps Desk FOCUS exercise, CC BY 4.0, synthetic Q3 2026"
+  },
+  "period": {
+    "start": "2026-07-01",
+    "end": "2026-09-30",
+    "days": 92
+  },
+  "counts": {
+    "billing_rows": 4433,
+    "source_columns": 26,
+    "duplicates_exact": 0,
+    "providers": {
+      "AWS": 2675,
+      "Google Cloud": 831,
+      "Microsoft": 927
+    },
+    "charge_categories": {
+      "Tax": 9,
+      "Usage": 4418,
+      "Purchase": 4,
+      "Credit": 1,
+      "Adjustment": 1
+    },
+    "blank_region_rows": 58,
+    "blank_resource_rows": 333,
+    "blank_tags_rows": 10,
+    "commitment_ids": 2,
+    "service_usage_groups": 27,
+    "daily_usage_groups": 2439
+  },
+  "totals_usd": {
+    "ListCost": "384715.51",
+    "ContractedCost": "384715.51",
+    "BilledCost": "332678.83",
+    "EffectiveCost": "213887.47"
+  },
+  "usage_totals_usd": {
+    "ListCost": "215643.17",
+    "ContractedCost": "215643.17",
+    "BilledCost": "163606.49",
+    "EffectiveCost": "197534.13"
+  },
+  "nonusage_totals_usd": {
+    "ListCost": "169072.34",
+    "ContractedCost": "169072.34",
+    "BilledCost": "169072.34",
+    "EffectiveCost": "16353.34"
+  },
+  "blank_resource_effective_cost_usd": "38597.49",
+  "google_flattened_credits_usd": "-6861.36",
+  "commitment_purchase_billed_usd": "152719.00",
+  "observed_orders": {
+    "rows": 92,
+    "total_orders": 4595393,
+    "date_range": [
+      "2026-07-01",
+      "2026-09-30"
+    ]
+  },
+  "checks": {
+    "cleaned_original_row_count_equal": true,
+    "cleaned_original_financial_totals_equal": true,
+    "cleaned_original_provider_charge_counts_equal": true,
+    "currency_single_usd": true,
+    "exact_duplicates_absent": true,
+    "usage_service_aggregate_reconciled": true,
+    "usage_daily_aggregate_reconciled": true,
+    "all_source_rows_in_charge_ledger": true
+  },
+  "limitations": [
+    "Synthetic data, no actual provider prices or SLA/CPU utilization",
+    "ListCost is not a verified current on-demand tariff",
+    "EffectiveCost amortizes commitments while BilledCost captures cash purchases; never sum both indiscriminately",
+    "All monetary data USD; aggregate PricingQuantity only when PricingUnit is identical",
+    "Commitment purchase costs and non-usage charges must remain separate from incremental usage scenarios",
+    "Google credits use a synthetic flattened x_Credits convention",
+    "No Week 3 savings amount has been estimated; assumptions require sign-off"
+  ]
+}

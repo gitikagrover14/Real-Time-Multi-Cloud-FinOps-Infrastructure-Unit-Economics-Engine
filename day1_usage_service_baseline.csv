@@ -1,0 +1,28 @@
+ProviderName,ServiceCategory,ServiceName,PricingUnit,ChargeFrequency,usage_rows,distinct_nonblank_resource_ids,missing_resource_rows,pricing_quantity_within_unit,ListCost_USD,ContractedCost_USD,BilledCost_USD,EffectiveCost_USD,UsedEffectiveCost_USD,UnusedEffectiveCost_USD
+AWS,Analytics,AWS Glue,DPU-Hours,Usage-Based,92,1,0,23682.0859,10420.15,10420.15,10420.15,10420.15,0.00,0.00
+AWS,Analytics,Amazon Athena,TB,Usage-Based,92,1,0,1559.8059,7799.06,7799.06,7799.06,7799.06,0.00,0.00
+AWS,Analytics,Amazon EMR,Hours,Usage-Based,92,1,0,53126.2277,14344.09,14344.09,14344.09,14344.09,0.00,0.00
+AWS,Compute,AWS Lambda,GB-Seconds,Usage-Based,92,1,0,95319423.1419,1588.62,1588.62,1588.62,1588.62,0.00,0.00
+AWS,Compute,Amazon Elastic Compute Cloud,Hours,Usage-Based,1427,12,0,20280,50449.92,50449.92,3499.92,37302.92,33803.00,0.00
+AWS,Compute,Savings Plans for AWS Compute usage,,Usage-Based,47,0,47,0,0.00,0.00,0.00,3917.00,0.00,3917.00
+AWS,Databases,Amazon ElastiCache,Hours,Usage-Based,92,1,0,2309.0862,1731.87,1731.87,1731.87,1731.87,0.00,0.00
+AWS,Databases,Amazon Relational Database Service,Hours,Usage-Based,184,2,0,4614.3278,12250.56,12250.56,12250.56,12250.56,0.00,0.00
+AWS,Management and Governance,Amazon CloudWatch,GB,Usage-Based,92,1,0,2179.1268,1089.56,1089.56,1089.56,1089.56,0.00,0.00
+AWS,Networking,Amazon CloudFront,GB,Usage-Based,92,1,0,70620.6203,6002.77,6002.77,6002.77,6002.77,0.00,0.00
+AWS,Networking,Elastic Load Balancing,LCU-Hours,Usage-Based,92,1,0,28970.2281,2897.01,2897.01,2897.01,2897.01,0.00,0.00
+AWS,Storage,Amazon Simple Storage Service,GB,Usage-Based,92,1,0,414414.8603,8288.31,8288.31,8288.31,8288.31,0.00,0.00
+AWS,Storage,Amazon Simple Storage Service,GB-Mo,Usage-Based,184,2,0,835262.9017,19211.08,19211.08,19211.08,19211.08,0.00,0.00
+Google Cloud,AI and Machine Learning,Vertex AI,Hours,Usage-Based,92,1,0,4617.128,6694.86,6694.86,6694.86,6694.86,0.00,0.00
+Google Cloud,Analytics,BigQuery,TiB,Usage-Based,92,0,92,2255.5028,14096.92,14096.92,14096.92,14096.92,0.00,0.00
+Google Cloud,Compute,Cloud Run,vCPU-Seconds,Usage-Based,92,1,0,77578967.8847,1861.90,1861.90,1861.90,1861.90,0.00,0.00
+Google Cloud,Compute,Compute Engine,Hours,Recurring,92,1,0,2208,4323.08,4323.08,4323.08,4323.08,0.00,0.00
+Google Cloud,Compute,Compute Engine,Hours,Usage-Based,276,3,0,6624,10292.04,10292.04,10292.04,3430.68,0.00,0.00
+Google Cloud,Networking,Cloud CDN,GiB,Usage-Based,92,0,92,30674.3127,2453.91,2453.91,2453.91,2453.91,0.00,0.00
+Google Cloud,Storage,Cloud Storage,GiB-Mo,Usage-Based,92,1,0,168126.3953,3362.56,3362.56,3362.56,3362.56,0.00,0.00
+Microsoft,Analytics,Azure Synapse Analytics,TB,Usage-Based,92,1,0,2113.1556,10565.77,10565.77,10565.77,10565.77,0.00,0.00
+Microsoft,Compute,Virtual Machines,Hours,Usage-Based,368,4,0,11041.8027,5934.87,5934.87,848.19,3917.19,3069.00,0.00
+Microsoft,Databases,SQL Database,vCore-Hours,Usage-Based,92,1,0,18457.4718,13473.96,13473.96,13473.96,13473.96,0.00,0.00
+Microsoft,Management and Governance,Azure Monitor,GB,Usage-Based,92,1,0,299.1411,688.02,688.02,688.02,688.02,0.00,0.00
+Microsoft,Networking,Bandwidth,GB,Usage-Based,92,0,92,16826.6085,1463.92,1463.92,1463.92,1463.92,0.00,0.00
+Microsoft,Security,Key Vault,10K Operations,Usage-Based,92,1,0,3738.2472,112.15,112.15,112.15,112.15,0.00,0.00
+Microsoft,Storage,Storage Accounts,GB-Mo,Usage-Based,92,1,0,230771.4101,4246.21,4246.21,4246.21,4246.21,0.00,0.00
