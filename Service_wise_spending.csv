@@ -1,0 +1,29 @@
+provider_name,service_name,total_records,total_billed_cost,total_effective_cost
+AWS,"Savings Plans for AWS Compute usage",48,149650.000000,3917.000000
+AWS,"Amazon Simple Storage Service",276,27499.390000,27499.390000
+AWS,Tax,3,14767.070000,14767.070000
+"Google Cloud","Compute Engine",368,14615.120000,7753.760000
+AWS,"Amazon EMR",92,14344.090000,14344.090000
+"Google Cloud",BigQuery,92,14096.920000,14096.920000
+Microsoft,"SQL Database",92,13473.960000,13473.960000
+AWS,"Amazon Relational Database Service",184,12250.560000,12250.560000
+Microsoft,"Azure Synapse Analytics",92,10565.770000,10565.770000
+AWS,"AWS Glue",92,10420.150000,10420.150000
+AWS,"Amazon Athena",92,7799.060000,7799.060000
+"Google Cloud","Vertex AI",92,6694.860000,6694.860000
+AWS,"Amazon CloudFront",92,6002.770000,6002.770000
+Microsoft,"Storage Accounts",93,3933.810000,3933.810000
+Microsoft,"Virtual Machines",371,3917.190000,3917.190000
+"Google Cloud","Cloud Storage",92,3362.560000,3362.560000
+AWS,"Elastic Load Balancing",92,2897.010000,2897.010000
+"Google Cloud","Cloud CDN",92,2453.910000,2453.910000
+"Google Cloud",Tax,3,2264.000000,2264.000000
+Microsoft,Tax,3,2134.670000,2134.670000
+"Google Cloud","Cloud Run",92,1861.900000,1861.900000
+AWS,"Amazon ElastiCache",92,1731.870000,1731.870000
+AWS,"AWS Lambda",92,1588.620000,1588.620000
+Microsoft,Bandwidth,92,1463.920000,1463.920000
+AWS,"Amazon CloudWatch",92,1089.560000,1089.560000
+AWS,"Amazon Elastic Compute Cloud",1428,999.920000,34802.920000
+Microsoft,"Azure Monitor",92,688.020000,688.020000
+Microsoft,"Key Vault",92,112.150000,112.150000
