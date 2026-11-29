@@ -1,0 +1,232 @@
+{
+  "day": "Week 3 Day 2",
+  "source_file": "focus_exercise_2026-q3.csv",
+  "source_sha256": "4ffabf3c733316096f496d3c9b19047d6ed5bf62a2cc3413be227f08dfc6265c",
+  "source_rows": 4433,
+  "source_columns": 26,
+  "historical_period": "2026-07-01 through 2026-09-30",
+  "historical_cost_baseline_usd": {
+    "ListCost": "384715.51",
+    "ContractedCost": "384715.51",
+    "BilledCost": "332678.83",
+    "EffectiveCost": "213887.47"
+  },
+  "comparison_rows": [
+    {
+      "provider": "AWS",
+      "arrangement": "AWS Compute Savings Plan",
+      "comparison_period": "2026 Q3 (92 days)",
+      "used_rows": 911,
+      "unused_rows": 47,
+      "purchase_rows": 1,
+      "on_demand_list_proxy_usd": "46950.00",
+      "commitment_used_effective_usd": "33803.00",
+      "commitment_unused_effective_usd": "3917.00",
+      "commitment_total_effective_usd": "37720.00",
+      "commitment_purchase_cash_billed_usd": "149650.00",
+      "q3_comparison_difference_usd": "9230.00",
+      "savings_percent_of_list_proxy": "19.66",
+      "unused_percent_of_commitment": "10.38",
+      "basis": "Covered-usage ListCost vs Used+Unused EffectiveCost; purchases excluded from accrued cost"
+    },
+    {
+      "provider": "Microsoft",
+      "arrangement": "Azure reserved VM",
+      "comparison_period": "2026 Q3 (92 days)",
+      "used_rows": 276,
+      "unused_rows": 0,
+      "purchase_rows": 3,
+      "on_demand_list_proxy_usd": "5086.68",
+      "commitment_used_effective_usd": "3069.00",
+      "commitment_unused_effective_usd": "0.00",
+      "commitment_total_effective_usd": "3069.00",
+      "commitment_purchase_cash_billed_usd": "3069.00",
+      "q3_comparison_difference_usd": "2017.68",
+      "savings_percent_of_list_proxy": "39.67",
+      "unused_percent_of_commitment": "0.00",
+      "basis": "Covered-usage ListCost vs Used+Unused EffectiveCost; purchases excluded from accrued cost"
+    },
+    {
+      "provider": "AWS + Microsoft",
+      "arrangement": "Combined eligible commitments (illustrative)",
+      "comparison_period": "2026 Q3 (92 days)",
+      "used_rows": 1187,
+      "unused_rows": 47,
+      "purchase_rows": 4,
+      "on_demand_list_proxy_usd": "52036.68",
+      "commitment_used_effective_usd": "36872.00",
+      "commitment_unused_effective_usd": "3917.00",
+      "commitment_total_effective_usd": "40789.00",
+      "commitment_purchase_cash_billed_usd": "152719.00",
+      "q3_comparison_difference_usd": "11247.68",
+      "savings_percent_of_list_proxy": "21.61",
+      "unused_percent_of_commitment": "9.60",
+      "basis": "Illustrative sum of two distinct vendor workloads; not a provider price comparison"
+    }
+  ],
+  "checks": [
+    {
+      "check": "Original billing rows",
+      "passed": true,
+      "observed": "4433"
+    },
+    {
+      "check": "Original FOCUS column count",
+      "passed": true,
+      "observed": "26"
+    },
+    {
+      "check": "Three cloud providers",
+      "passed": true,
+      "observed": "['AWS', 'Google Cloud', 'Microsoft']"
+    },
+    {
+      "check": "Billing dates cover 92 days",
+      "passed": true,
+      "observed": "2026-07-01..2026-09-30 (92 dates)"
+    },
+    {
+      "check": "All billing currencies USD",
+      "passed": true,
+      "observed": "{'USD'}"
+    },
+    {
+      "check": "No identical raw rows",
+      "passed": true,
+      "observed": "0"
+    },
+    {
+      "check": "Original billed-cost total",
+      "passed": true,
+      "observed": "332678.83"
+    },
+    {
+      "check": "Original effective-cost total",
+      "passed": true,
+      "observed": "213887.47"
+    },
+    {
+      "check": "Original list-cost total",
+      "passed": true,
+      "observed": "384715.51"
+    },
+    {
+      "check": "AWS covered records",
+      "passed": true,
+      "observed": "911"
+    },
+    {
+      "check": "AWS unused commitment rows",
+      "passed": true,
+      "observed": "47"
+    },
+    {
+      "check": "AWS purchase rows",
+      "passed": true,
+      "observed": "1"
+    },
+    {
+      "check": "AWS commitment purchase payment",
+      "passed": true,
+      "observed": "149650.00"
+    },
+    {
+      "check": "AWS recognized quarter fixed-cost",
+      "passed": true,
+      "observed": "37720.00"
+    },
+    {
+      "check": "AWS unused recognized commitment cost",
+      "passed": true,
+      "observed": "3917.00"
+    },
+    {
+      "check": "AWS covered list-rate proxy",
+      "passed": true,
+      "observed": "46950.00"
+    },
+    {
+      "check": "AWS modeled advantage",
+      "passed": true,
+      "observed": "9230.00"
+    },
+    {
+      "check": "AWS 92-day daily ledger",
+      "passed": true,
+      "observed": "92"
+    },
+    {
+      "check": "AWS daily commitment recognition is $410",
+      "passed": true,
+      "observed": "daily min/max=['410.00']"
+    },
+    {
+      "check": "AWS unused commitment begins 15 Aug",
+      "passed": true,
+      "observed": "2026-08-15"
+    },
+    {
+      "check": "Azure covered records",
+      "passed": true,
+      "observed": "276"
+    },
+    {
+      "check": "Azure purchase rows",
+      "passed": true,
+      "observed": "3"
+    },
+    {
+      "check": "Azure reservation cost equals 3 months purchase cash",
+      "passed": true,
+      "observed": "3069.00"
+    },
+    {
+      "check": "Azure covered list-rate proxy",
+      "passed": true,
+      "observed": "5086.68"
+    },
+    {
+      "check": "Azure modeled advantage",
+      "passed": true,
+      "observed": "2017.68"
+    },
+    {
+      "check": "Azure 3-month reconciliation",
+      "passed": true,
+      "observed": "[('2026-07', '1023.00'), ('2026-08', '1023.00'), ('2026-09', '1023.00')]"
+    },
+    {
+      "check": "All used rows zero billed cost",
+      "passed": true,
+      "observed": "all used rows"
+    },
+    {
+      "check": "Commitment quarter advantage equals sum provider advantages",
+      "passed": true,
+      "observed": "11247.68"
+    },
+    {
+      "check": "No non-commitment charge included in comparison",
+      "passed": true,
+      "observed": "AWS 959, Azure 279"
+    },
+    {
+      "check": "AWS used + unused effective recognized 92-day fixed total",
+      "passed": true,
+      "observed": "37720.00"
+    },
+    {
+      "check": "Azure monthly rows reconcile to 3-month sum",
+      "passed": true,
+      "observed": "3069.00"
+    }
+  ],
+  "checks_passed": 31,
+  "checks_total": 31,
+  "notes": [
+    "Synthetic billing data only; ListCost used on eligible commitment-covered Usage rows is a hypothetical on-demand price proxy.",
+    "Commitment effective cost includes AWS unused recognized cost; Purchase billed cost tracked separately, never added to EffectiveCost.",
+    "This is a 92-day ex-post counterfactual, not a full-term forward-looking procurement recommendation.",
+    "Gitika live MySQL and dbt pipeline not executed here."
+  ]
+}

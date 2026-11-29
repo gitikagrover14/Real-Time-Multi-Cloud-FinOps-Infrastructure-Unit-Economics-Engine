@@ -1,0 +1,13 @@
+input_id,provider,value,unit,status,description
+historical_aws_covered_usage_list_proxy,AWS,46950.00,USD_Q3,OBSERVED_SYNTHETIC_LIST_COST,"Sum ListCost over Used AWS Savings Plan usage; illustrative on-demand proxy, not verified rate card"
+historical_aws_commitment_accrued_cost,AWS,37720.00,USD_Q3,OBSERVED_SYNTHETIC_EFFECTIVE_COST,Used + Unused effective cost; includes sunk/unused commitment
+historical_aws_unutilized_amount,AWS,3917.00,USD_Q3,OBSERVED_SYNTHETIC_EFFECTIVE_COST,Unutilized fixed commitment; not savings
+aws_upfront_full_term_billed,AWS,149650.00,USD_365_DAYS,OBSERVED_SYNTHETIC_PURCHASE,Full 365-day upfront invoice; exclude from quarter accrued comparison
+historical_azure_covered_usage_list_proxy,Microsoft,5086.68,USD_Q3,OBSERVED_SYNTHETIC_LIST_COST,Synthetic VM covered-usage ListCost
+historical_azure_committed_effective,Microsoft,3069.00,USD_Q3,OBSERVED_SYNTHETIC_EFFECTIVE_COST,Used reservation effective cost; not full future term
+on_demand_future_rate,AWS + Microsoft,,USD_PER_COMPARABLE_UNIT,REQUIRES_HYPOTHESIS_OR_QUOTE,Provider/SKU/region/term-specific future on-demand rate required Day 3
+reservation_future_term_cost,AWS + Microsoft,,USD_PER_TERM,REQUIRES_HYPOTHESIS_OR_QUOTE,Quote or explicit synthetic assumption for new commitment required Day 3
+future_eligible_usage_multiplier,AWS + Microsoft,,MULTIPLIER,REQUIRES_FORECAST_OR_ASSUMPTION,Day 3 forecast or stated hypothetical demand; no extrapolation of Q3 alone
+commitment_coverage_fraction,AWS + Microsoft,,0_TO_1,REQUIRES_HYPOTHESIS,Must model unused capacity and on-demand overflow separately
+capacity_sla_constraints,AWS + Microsoft,,TEXT,REQUIRES_EXTERNAL_INPUT,Scaling strategies require load telemetry and SLA/capacity floor; not inferable from FOCUS
+google_commitment,Google Cloud,,USD_Q3,OUT_OF_SCOPE,Google x_Credits is a synthetic flattened credit mechanism and is not directly comparable reservation rate

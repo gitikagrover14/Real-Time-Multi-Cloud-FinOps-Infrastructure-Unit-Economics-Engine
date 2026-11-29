@@ -1,0 +1,4 @@
+provider,arrangement,comparison_period,used_rows,unused_rows,purchase_rows,on_demand_list_proxy_usd,commitment_used_effective_usd,commitment_unused_effective_usd,commitment_total_effective_usd,commitment_purchase_cash_billed_usd,q3_comparison_difference_usd,savings_percent_of_list_proxy,unused_percent_of_commitment,basis
+AWS,AWS Compute Savings Plan,2026 Q3 (92 days),911,47,1,46950.00,33803.00,3917.00,37720.00,149650.00,9230.00,19.66,10.38,Covered-usage ListCost vs Used+Unused EffectiveCost; purchases excluded from accrued cost
+Microsoft,Azure reserved VM,2026 Q3 (92 days),276,0,3,5086.68,3069.00,0.00,3069.00,3069.00,2017.68,39.67,0.00,Covered-usage ListCost vs Used+Unused EffectiveCost; purchases excluded from accrued cost
+AWS + Microsoft,Combined eligible commitments (illustrative),2026 Q3 (92 days),1187,47,4,52036.68,36872.00,3917.00,40789.00,152719.00,11247.68,21.61,9.60,Illustrative sum of two distinct vendor workloads; not a provider price comparison
