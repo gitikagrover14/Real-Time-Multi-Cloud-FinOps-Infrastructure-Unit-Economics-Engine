@@ -1,0 +1,21 @@
+provider_name,service_name,resource_id,total_records,total_billed_cost,total_effective_cost
+AWS,"Savings Plans for AWS Compute usage",arn:aws:savingsplans::100000000101:savingsplan/00000000-0000-4000-8000-00000000sp01,1,149650.000000,0.000000
+AWS,"Amazon Simple Storage Service",arn:aws:s3:::nw-data-lake-raw,92,17265.920000,17265.920000
+AWS,"Amazon EMR",arn:aws:elasticmapreduce:us-east-1:100000000102:cluster/j-NW0000000001,92,14344.090000,14344.090000
+Microsoft,"SQL Database",/subscriptions/00000000-0000-0000-0000-0000000a0001/resourceGroups/nw-analytics/providers/Microsoft.Sql/servers/nw-ana-sql/databases/reporting,92,13473.960000,13473.960000
+Microsoft,"Azure Synapse Analytics",/subscriptions/00000000-0000-0000-0000-0000000a0001/resourceGroups/nw-analytics/providers/Microsoft.Synapse/workspaces/nw-synapse,92,10565.770000,10565.770000
+AWS,"AWS Glue",arn:aws:glue:us-east-1:100000000102:job/nw-nightly-etl,92,10420.150000,10420.150000
+AWS,"Amazon Relational Database Service",arn:aws:rds:us-east-1:100000000101:db:nw-orders-db,92,9804.840000,9804.840000
+AWS,"Amazon Simple Storage Service",arn:aws:s3:::nw-ml-embeddings-replica,92,8288.310000,8288.310000
+AWS,"Amazon Athena",arn:aws:athena:us-east-1:100000000102:workgroup/nw-analysts,92,7799.060000,7799.060000
+"Google Cloud","Vertex AI",//aiplatform.googleapis.com/projects/nw-ml-prod/locations/us-central1/endpoints/nw-recs,92,6694.860000,6694.860000
+AWS,"Amazon CloudFront",arn:aws:cloudfront::100000000101:distribution/ENW0000000001,92,6002.770000,6002.770000
+"Google Cloud","Compute Engine",//compute.googleapis.com/projects/nw-ml-prod/regions/us-central1/commitments/nw-cud-1yr,92,4323.080000,4323.080000
+Microsoft,"Storage Accounts",/subscriptions/00000000-0000-0000-0000-0000000a0001/resourceGroups/nw-analytics/providers/Microsoft.Storage/storageAccounts/nwanalake01,93,3933.810000,3933.810000
+"Google Cloud","Compute Engine",//compute.googleapis.com/projects/nw-ml-prod/zones/us-central1-a/instances/gke-nw-ml-pool-03,92,3430.680000,1143.560000
+"Google Cloud","Compute Engine",//compute.googleapis.com/projects/nw-ml-prod/zones/us-central1-a/instances/gke-nw-ml-pool-02,92,3430.680000,1143.560000
+"Google Cloud","Compute Engine",//compute.googleapis.com/projects/nw-ml-prod/zones/us-central1-a/instances/gke-nw-ml-pool-01,92,3430.680000,1143.560000
+"Google Cloud","Cloud Storage",//storage.googleapis.com/projects/_/buckets/nw-ml-datasets,92,3362.560000,3362.560000
+Microsoft,"Virtual Machines",/providers/Microsoft.Capacity/reservationOrders/00000000-0000-0000-0000-00000000r001/reservations/00000000-0000-0000-0000-00000000r002,3,3069.000000,0.000000
+AWS,"Elastic Load Balancing",arn:aws:elasticloadbalancing:us-east-1:100000000101:loadbalancer/app/nw-web/0000000000000001,92,2897.010000,2897.010000
+AWS,"Amazon Relational Database Service",arn:aws:rds:us-east-1:100000000103:db:nw-stg-orders-db,92,2445.720000,2445.720000
