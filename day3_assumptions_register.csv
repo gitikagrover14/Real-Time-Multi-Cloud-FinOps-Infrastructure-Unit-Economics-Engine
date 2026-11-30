@@ -1,0 +1,16 @@
+parameter,value,provenance,meaning
+source_period,2026-07-01 to 2026-09-30,OBSERVED_SYNTHETIC,92-day hypothetical Q3 replay; not future period forecast
+aws_eligible_list_cost,46950.00,OBSERVED_SYNTHETIC,Q3 covered Used usage ListCost; on-demand rate proxy
+azure_eligible_list_cost,5086.68,OBSERVED_SYNTHETIC,Q3 covered Used usage ListCost; on-demand rate proxy
+aws_fixed_q3,37720.00,OBSERVED_SYNTHETIC,Used+Unused Q3 EffectiveCost; not add full upfront cash
+azure_fixed_q3,3069.00,OBSERVED_SYNTHETIC,Q3 amortized reservation usage cost
+aws_capacity_proxy_daily,569.48,CALIBRATED_ASSUMPTION,"Maximum observed daily used ListCost; synthetic proxy capacity, not physical cloud capacity"
+azure_capacity_proxy_daily,55.29,CALIBRATED_ASSUMPTION,Maximum observed daily used ListCost; reservation actual physical capacity unknown
+demand_multipliers,"0.60,0.80,1.00,1.20,1.50",HYPOTHETICAL,Proportional change in same eligible workloads and list-rate proxy
+aws_azure_commitment_fractions,"0,0.25,0.50,0.75,1.00,1.25",HYPOTHETICAL,"Procurement levels: 0=all-on-demand, 1=reference-sized, >1=over-commitment"
+linear_price_capacity_scaling,yes,HYPOTHETICAL_MODEL_RULE,Fractional commitment scales both daily fixed price and USD-list-equivalent proxy capacity
+overflow_pricing,synthetic list proxy dollar-for-dollar,HYPOTHETICAL_MODEL_RULE,Uncovered consumption billed as on-demand-equivalent list-cost proxy
+fixed_fee_treatment,daily modeled amortized Q3 amount,HYPOTHETICAL_MODEL_RULE,"Treat all commitment fees as fixed per scenario, including unused capacity"
+current_contracts,not cancelable in model,LIMITATION,Already purchased AWS one-year plan and Azure reserved term cannot be resized retroactively; counterfactual only
+discounts_eligibility,unchanged synthetic eligible cohort,LIMITATION,"No other providers, services, new SKU types or resource scheduling constraints assessed"
+noncovered_cloud_spend,excluded,LIMITATION,"Non-commitment AWS/Azure usage, Google Cloud, taxes, credits, adjustments excluded from like-for-like comparison"

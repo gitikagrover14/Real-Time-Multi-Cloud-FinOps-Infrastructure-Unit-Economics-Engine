@@ -1,0 +1,262 @@
+{
+  "task": "Week 3 Day 3 \u2014 What-If Scenario Model Development",
+  "source_csv_name": "focus_exercise_2026-q3.csv",
+  "source_sha256": "4ffabf3c733316096f496d3c9b19047d6ed5bf62a2cc3413be227f08dfc6265c",
+  "source_billing_records": 4433,
+  "source_days": 92,
+  "calibration": {
+    "AWS": {
+      "eligible_list_proxy_usd": "46950.00",
+      "fixed_q3_effective_usd": "37720.00",
+      "historical_unused_q3_usd": "3917.00",
+      "capacity_proxy_daily_usd": "569.48",
+      "purchase_cash_full_or_quarter_usd": "149650.00"
+    },
+    "Microsoft": {
+      "eligible_list_proxy_usd": "5086.68",
+      "fixed_q3_effective_usd": "3069.00",
+      "historical_unused_q3_usd": "0.00",
+      "capacity_proxy_daily_usd": "55.29",
+      "purchase_cash_full_or_quarter_usd": "3069.00"
+    }
+  },
+  "simulation_grid": {
+    "demand_multipliers": [
+      "0.60",
+      "0.80",
+      "1.00",
+      "1.20",
+      "1.50"
+    ],
+    "commitment_fractions": [
+      "0",
+      "0.25",
+      "0.50",
+      "0.75",
+      "1.00",
+      "1.25"
+    ],
+    "provider_scenarios": 60,
+    "combined_scenarios": 180,
+    "daily_scenario_detail_rows": 5520
+  },
+  "replayed_reference_size": {
+    "demand_multiplier": "1.00",
+    "aws_commitment_fraction": "1.00",
+    "azure_commitment_fraction": "1.00",
+    "on_demand_only_usd": "52036.68",
+    "fixed_commitment_usd": "40789.00",
+    "covered_list_proxy_usd": "52036.68",
+    "overflow_on_demand_usd": "0.00",
+    "scenario_total_usd": "40789.00",
+    "scenario_advantage_usd": "11247.68",
+    "unused_capacity_proxy_usd_days": "5442.16",
+    "indicative_unused_commitment_usd": "3918.11",
+    "coverage_pct": "100.00",
+    "advantage_pct": "21.61"
+  },
+  "best_policy_by_demand": [
+    {
+      "demand_multiplier": "0.60",
+      "aws_commitment_fraction": "0.50",
+      "azure_commitment_fraction": "0.50",
+      "on_demand_only_usd": "31222.01",
+      "fixed_commitment_usd": "20394.50",
+      "covered_list_proxy_usd": "28150.90",
+      "overflow_on_demand_usd": "3071.11",
+      "scenario_total_usd": "23465.61",
+      "scenario_advantage_usd": "7756.40",
+      "unused_capacity_proxy_usd_days": "588.52",
+      "indicative_unused_commitment_usd": "423.71",
+      "coverage_pct": "90.16",
+      "advantage_pct": "24.84"
+    },
+    {
+      "demand_multiplier": "0.80",
+      "aws_commitment_fraction": "0.75",
+      "azure_commitment_fraction": "0.75",
+      "on_demand_only_usd": "41629.34",
+      "fixed_commitment_usd": "30591.75",
+      "covered_list_proxy_usd": "40093.97",
+      "overflow_on_demand_usd": "1535.38",
+      "scenario_total_usd": "32127.13",
+      "scenario_advantage_usd": "9502.21",
+      "unused_capacity_proxy_usd_days": "3015.16",
+      "indicative_unused_commitment_usd": "2170.78",
+      "coverage_pct": "96.31",
+      "advantage_pct": "22.83"
+    },
+    {
+      "demand_multiplier": "1.00",
+      "aws_commitment_fraction": "0.75",
+      "azure_commitment_fraction": "1.00",
+      "on_demand_only_usd": "52036.68",
+      "fixed_commitment_usd": "31359.00",
+      "covered_list_proxy_usd": "44380.80",
+      "overflow_on_demand_usd": "7655.88",
+      "scenario_total_usd": "39014.88",
+      "scenario_advantage_usd": "13021.80",
+      "unused_capacity_proxy_usd_days": "0.00",
+      "indicative_unused_commitment_usd": "0.00",
+      "coverage_pct": "85.29",
+      "advantage_pct": "25.02"
+    },
+    {
+      "demand_multiplier": "1.20",
+      "aws_commitment_fraction": "1.00",
+      "azure_commitment_fraction": "1.25",
+      "on_demand_only_usd": "62444.02",
+      "fixed_commitment_usd": "41556.25",
+      "covered_list_proxy_usd": "57319.13",
+      "overflow_on_demand_usd": "5124.89",
+      "scenario_total_usd": "46681.14",
+      "scenario_advantage_usd": "15762.88",
+      "unused_capacity_proxy_usd_days": "1431.38",
+      "indicative_unused_commitment_usd": "1000.87",
+      "coverage_pct": "91.79",
+      "advantage_pct": "25.24"
+    },
+    {
+      "demand_multiplier": "1.50",
+      "aws_commitment_fraction": "1.25",
+      "azure_commitment_fraction": "1.25",
+      "on_demand_only_usd": "78055.02",
+      "fixed_commitment_usd": "50986.25",
+      "covered_list_proxy_usd": "70377.24",
+      "overflow_on_demand_usd": "7677.78",
+      "scenario_total_usd": "58664.03",
+      "scenario_advantage_usd": "19390.99",
+      "unused_capacity_proxy_usd_days": "1471.31",
+      "indicative_unused_commitment_usd": "1059.28",
+      "coverage_pct": "90.16",
+      "advantage_pct": "24.84"
+    }
+  ],
+  "validation_checks": [
+    {
+      "name": "original billing row count",
+      "passed": true,
+      "observed": "4433"
+    },
+    {
+      "name": "all synthetic baseline eligible demand matches Day 2",
+      "passed": true,
+      "observed": "52036.68"
+    },
+    {
+      "name": "total historical fixed commitment Q3 matches Day 2",
+      "passed": true,
+      "observed": "40789.00"
+    },
+    {
+      "name": "AWS capacity proxy derived from Q3 max list usage",
+      "passed": true,
+      "observed": "569.48"
+    },
+    {
+      "name": "Azure capacity proxy derived from Q3 max list usage",
+      "passed": true,
+      "observed": "55.29"
+    },
+    {
+      "name": "AWS actual Q3 unused effective cost",
+      "passed": true,
+      "observed": "3917.00"
+    },
+    {
+      "name": "92 days in provider inputs",
+      "passed": true,
+      "observed": "AWS 92 / Azure 92"
+    },
+    {
+      "name": "60 provider policy summaries",
+      "passed": true,
+      "observed": "60"
+    },
+    {
+      "name": "180 combined purchasing policies",
+      "passed": true,
+      "observed": "180"
+    },
+    {
+      "name": "5520 daily provider-policy observations",
+      "passed": true,
+      "observed": "5520"
+    },
+    {
+      "name": "25 selected examples",
+      "passed": true,
+      "observed": "25"
+    },
+    {
+      "name": "5 cost-minimum policies",
+      "passed": true,
+      "observed": "5"
+    },
+    {
+      "name": "current-sized Q3 replay fixed equals source historical committed effective",
+      "passed": true,
+      "observed": "40789.00"
+    },
+    {
+      "name": "Q3 current-sized replay no on-demand overflow at historical demand",
+      "passed": true,
+      "observed": "0.00"
+    },
+    {
+      "name": "current-sized Q3 replay scenario cost matches historical commitment",
+      "passed": true,
+      "observed": "40789.00"
+    },
+    {
+      "name": "current-sized Q3 replay reproduces Day 2 cost advantage",
+      "passed": true,
+      "observed": "11247.68"
+    },
+    {
+      "name": "all on-demand baseline Q3 equals $52036.68",
+      "passed": true,
+      "observed": "52036.68"
+    },
+    {
+      "name": "all-on-demand strategy has zero hypothetical savings in each demand case",
+      "passed": true,
+      "observed": "0.00"
+    },
+    {
+      "name": "combined scenario cost = fixed + overflow",
+      "passed": true,
+      "observed": "all 180 rows"
+    },
+    {
+      "name": "combined savings = on-demand reference minus scenario cost",
+      "passed": true,
+      "observed": "all 180 rows"
+    },
+    {
+      "name": "each combined scenario cost at least zero",
+      "passed": true,
+      "observed": "all 180 rows"
+    },
+    {
+      "name": "zero commitments produce no unused capacity",
+      "passed": true,
+      "observed": "all all-on-demand strategies"
+    },
+    {
+      "name": "low demand can create overcommitment costs",
+      "passed": true,
+      "observed": "at least one hypothetical negative savings case"
+    }
+  ],
+  "validation_passed": 23,
+  "validation_total": 23,
+  "warnings": [
+    "All source provider prices are fictional and ListCost is only a synthetic on-demand-equivalent proxy.",
+    "Capacity proxy is inferred from historical covered ListCost peaks, not vCPU/GB or contract SKU capacity.",
+    "The new fractional commitment and proportional discount/price rule are hypothetical; vendors need not offer these contracts.",
+    "This is a 92-day Q3 backcast with synthetic demand shocks, NOT a forecast or actual renegotiation of the already-sunk annual AWS purchase.",
+    "The model excludes non-covered spending; best-policy rows are only minima within this experimental grid.",
+    "Gitika live MySQL/dbt and future forecasting outputs were not accessed or executed."
+  ]
+}

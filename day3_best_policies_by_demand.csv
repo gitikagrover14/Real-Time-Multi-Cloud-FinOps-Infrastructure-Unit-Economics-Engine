@@ -1,0 +1,6 @@
+demand_multiplier,aws_commitment_fraction,azure_commitment_fraction,on_demand_only_usd,fixed_commitment_usd,covered_list_proxy_usd,overflow_on_demand_usd,scenario_total_usd,scenario_advantage_usd,unused_capacity_proxy_usd_days,indicative_unused_commitment_usd,coverage_pct,advantage_pct
+0.60,0.50,0.50,31222.01,20394.50,28150.90,3071.11,23465.61,7756.40,588.52,423.71,90.16,24.84
+0.80,0.75,0.75,41629.34,30591.75,40093.97,1535.38,32127.13,9502.21,3015.16,2170.78,96.31,22.83
+1.00,0.75,1.00,52036.68,31359.00,44380.80,7655.88,39014.88,13021.80,0.00,0.00,85.29,25.02
+1.20,1.00,1.25,62444.02,41556.25,57319.13,5124.89,46681.14,15762.88,1431.38,1000.87,91.79,25.24
+1.50,1.25,1.25,78055.02,50986.25,70377.24,7677.78,58664.03,19390.99,1471.31,1059.28,90.16,24.84

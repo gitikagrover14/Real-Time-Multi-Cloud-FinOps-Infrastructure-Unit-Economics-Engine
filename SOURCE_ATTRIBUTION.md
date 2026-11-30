@@ -1,9 +1,10 @@
-# Source data attribution
+# Synthetic source data attribution
 
-`focus_exercise_2026-q3.csv`: synthetic FOCUS-format cloud billing data for fictional Northwind Analytics, by **The FinOps Desk**.
+- **Source file:** `focus_exercise_2026-q3.csv`
+- **Publisher:** The FinOps Desk — *FOCUS Analysis Exercise: Northwind Analytics Q3 2026*
+- **Link:** https://finopscourse.com/resources/focus-analysis-exercise
+- **License:** Creative Commons Attribution 4.0 International (CC BY 4.0)
+- **Nature:** Completely synthetic cloud billing examples, not real provider bills, market prices, or customer data. FOCUS field names are a practical subset and contain a flattened synthetic Google credit column.
+- **Day 2 comparison input:** `day2_purchasing_comparison.csv` was calculated from the original source by the Taeyun Week 3 Day 2 analysis. It is used here as a *reconciliation reference*, not an independent vendor pricing source.
 
-Source: https://finopscourse.com/resources/focus-analysis-exercise  
-License: Creative Commons Attribution 4.0 International (CC BY 4.0) — https://creativecommons.org/licenses/by/4.0/  
-All values are synthetic, *not* actual AWS, Azure, or Google Cloud prices or bills.
-
-The original CSV is included here so Taeyun's Day 2 script and notebook can run reproducibly, without needing access to Gitika's MySQL instance. The bundled CSV should not be mistaken for real customer data.
+No original source records have been altered for this exercise. All modeled changes are stored separately as generated scenario outputs.
