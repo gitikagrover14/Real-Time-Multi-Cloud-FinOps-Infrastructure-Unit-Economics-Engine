@@ -1,0 +1,8 @@
+Week 3 Day 4: 23 internal validations passed
+Combined cases: 72; provider cases: 144; provider-day rows: 11232
+fixed_peak_calibration 48732.06 0.00
+fixed_p90_calibration 48732.06 0.00
+lag1_buffer_10pct 47748.04 984.02
+rolling7_max_buffer_10pct 48962.95 -230.89
+ramp_limited_lag1 47759.53 972.53
+perfect_daily_oracle 43301.75 5430.31

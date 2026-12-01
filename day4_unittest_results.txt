@@ -1,0 +1,30 @@
+test_78_days_after_14_day_calibration (test_week3_day4_dynamic_scaling.Day4ValidationTests.test_78_days_after_14_day_calibration) ... ok
+test_build_recreates_expected_counts_and_checks (test_week3_day4_dynamic_scaling.Day4ValidationTests.test_build_recreates_expected_counts_and_checks) ... ok
+test_comparator_no_double_count_fixed_cost (test_week3_day4_dynamic_scaling.Day4ValidationTests.test_comparator_no_double_count_fixed_cost) ... ok
+test_cost_identity_daily (test_week3_day4_dynamic_scaling.Day4ValidationTests.test_cost_identity_daily) ... ok
+test_day3_awslists_sum (test_week3_day4_dynamic_scaling.Day4ValidationTests.test_day3_awslists_sum) ... ok
+test_day3_azure_list_sum (test_week3_day4_dynamic_scaling.Day4ValidationTests.test_day3_azure_list_sum) ... ok
+test_emergency_fallback_preserves_required_usage (test_week3_day4_dynamic_scaling.Day4ValidationTests.test_emergency_fallback_preserves_required_usage) ... ok
+test_fixed_commitment_is_same_across_scaling_policies (test_week3_day4_dynamic_scaling.Day4ValidationTests.test_fixed_commitment_is_same_across_scaling_policies) ... ok
+test_fixed_peak_is_constant (test_week3_day4_dynamic_scaling.Day4ValidationTests.test_fixed_peak_is_constant) ... ok
+test_lag1_does_not_use_current_day (test_week3_day4_dynamic_scaling.Day4ValidationTests.test_lag1_does_not_use_current_day) ... ok
+test_nearest_rank_p90 (test_week3_day4_dynamic_scaling.Day4ValidationTests.test_nearest_rank_p90) ... ok
+test_non_finite_rejected (test_week3_day4_dynamic_scaling.Day4ValidationTests.test_non_finite_rejected) ... ok
+test_non_numeric_rejected (test_week3_day4_dynamic_scaling.Day4ValidationTests.test_non_numeric_rejected) ... ok
+test_oracle_has_zero_emergency (test_week3_day4_dynamic_scaling.Day4ValidationTests.test_oracle_has_zero_emergency) ... ok
+test_reference_commitment_fixed_reconciles (test_week3_day4_dynamic_scaling.Day4ValidationTests.test_reference_commitment_fixed_reconciles) ... ok
+test_simulation_no_negative_spend (test_week3_day4_dynamic_scaling.Day4ValidationTests.test_simulation_no_negative_spend) ... ok
+test_source_5520_provider_days (test_week3_day4_dynamic_scaling.Day4ValidationTests.test_source_5520_provider_days) ... ok
+test_source_has_60_provider_policies (test_week3_day4_dynamic_scaling.Day4ValidationTests.test_source_has_60_provider_policies) ... ok
+test_source_has_full_q3_range (test_week3_day4_dynamic_scaling.Day4ValidationTests.test_source_has_full_q3_range) ... ok
+test_source_malformed_shape_rejected (test_week3_day4_dynamic_scaling.Day4ValidationTests.test_source_malformed_shape_rejected) ... ok
+test_spike_demand_multiplied_1point6 (test_week3_day4_dynamic_scaling.Day4ValidationTests.test_spike_demand_multiplied_1point6) ... ok
+test_spike_only_5_days (test_week3_day4_dynamic_scaling.Day4ValidationTests.test_spike_only_5_days) ... ok
+test_stagnant_full_commitment_has_no_scaling_advantage (test_week3_day4_dynamic_scaling.Day4ValidationTests.test_stagnant_full_commitment_has_no_scaling_advantage) ... ok
+test_unknown_scaler_fails (test_week3_day4_dynamic_scaling.Day4ValidationTests.test_unknown_scaler_fails) ... ok
+test_zero_commitment_no_fixed_cost (test_week3_day4_dynamic_scaling.Day4ValidationTests.test_zero_commitment_no_fixed_cost) ... ok
+
+----------------------------------------------------------------------
+Ran 25 tests in 1.591s
+
+OK

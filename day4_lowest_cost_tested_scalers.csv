@@ -1,0 +1,13 @@
+demand_profile,purchasing_plan,cheapest_tested_nonoracle_scaler,simulation_total_usd,difference_vs_static_peak_usd,emergency_provider_days
+0.80,all_on_demand,lag1_buffer_10pct,38198.43,787.22,0
+0.80,reference_size,fixed_peak_calibration,34587.00,0.00,0
+0.80,mixed_aws75_azure100,lag1_buffer_10pct,27594.70,1218.27,0
+1.00,all_on_demand,lag1_buffer_10pct,47748.04,984.02,0
+1.00,reference_size,fixed_peak_calibration,34587.00,0.00,0
+1.00,mixed_aws75_azure100,lag1_buffer_10pct,33248.24,4448.62,7
+1.20,all_on_demand,lag1_buffer_10pct,57297.64,1180.83,0
+1.20,reference_size,lag1_buffer_10pct,39547.11,4786.30,0
+1.20,mixed_aws75_azure100,lag1_buffer_10pct,42782.72,4660.55,7
+spike_sep14_18,all_on_demand,lag1_buffer_10pct,49846.83,172.52,2
+spike_sep14_18,reference_size,fixed_peak_calibration,35874.29,0.00,10
+spike_sep14_18,mixed_aws75_azure100,lag1_buffer_10pct,35364.75,3619.40,8

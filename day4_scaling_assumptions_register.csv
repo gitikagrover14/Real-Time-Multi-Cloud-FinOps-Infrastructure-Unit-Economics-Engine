@@ -1,0 +1,17 @@
+parameter,value,type,explanation
+original_period,2026-07-01 through 2026-09-30,SOURCE,"Synthetic Day 3 Q3 historical demand replay, not live metering"
+calibration_window,2026-07-01 through 2026-07-14 (14 days),MODEL_DESIGN,Only calibration data may set fixed-peak/p90 baseline; excluded from scored spend
+evaluation_window,2026-07-15 through 2026-09-30 (78 days),MODEL_DESIGN,Out-of-calibration comparison for all policies; no training-window cost included
+demand_profiles,"0.80,1.00,1.20,spike_sep14_18",SCENARIO,"0.8x 1.0x 1.2x, or 1.6x only Sep 14–18"
+commitment_plans,"{'all_on_demand': {'AWS': '0', 'Microsoft': '0'}, 'reference_size': {'AWS': '1.00', 'Microsoft': '1.00'}, 'mixed_aws75_azure100': {'AWS': '0.75', 'Microsoft': '1.00'}}",SCENARIO,AWS/Azure fixed commitment fractions; current commitments cannot actually be resized
+capacity_unit,USD/day synthetic on-demand-equivalent ListCost proxy,MAJOR_LIMITATION,"Not vCPU, RAM, instances, real provisioning, SKU, or measurable resource requirement"
+provisioned_capacity_pricing,1.00 USD per unit of list-price-equivalent capacity,HYPOTHETICAL,Assumes capacity is billed even when idle; not serverless/per-usage billing
+emergency_fallback,1.25x ListCost proxy,HYPOTHETICAL,Emergency capacity always available; availability/SLA unverified
+resize_overhead,0.02 × absolute provision change,HYPOTHETICAL,Fictional provider switching/friction cost
+lag1_buffer,1.10,HYPOTHETICAL,Next-day capacity = previous-day demand residual plus 10% buffer
+rolling7,last 7 days max × 1.10,HYPOTHETICAL,Only prior observed demand is used; buffers uncertain spikes
+ramp_rate,0.25 of calibration peak per day,HYPOTHETICAL,Caps capacity changes; can require costly emergency service
+perfect_daily_oracle,same-day exact residual,UNATTAINABLE_BENCHMARK,Perfect future information; switching friction still charged
+fixed_peak_baseline,max first 14 days residual,COMPARATOR,Provisioned on-demand compute capacity kept running at constant level
+other_spend,excluded,LIMITATION,"Google Cloud, tax, credits, and workloads outside Day 3 eligible cohorts are not modeled"
+Gitika_forecast,not substituted,INTEGRATION,Whole-cloud daily BilledCost forecasts cannot be used directly as covered ListCost workload units

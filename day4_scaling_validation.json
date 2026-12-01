@@ -1,0 +1,271 @@
+{
+  "task": "Week 3 Day 4 \u2013 Dynamic Scaling Simulations",
+  "source": "Reused Day 3 provider-day demand/commitment scenario CSV",
+  "source_sha256": "fd836a4563121873b201adad304c2a17498683003dcc2da6d83d5fa69c00e863",
+  "day3_matrix_sha256": "fc8e7e41320b5cc60d183af37dee8c051801d0cfd059dca754b427eb52b9ac01",
+  "calibration_days": 14,
+  "evaluation_days": 78,
+  "providers": [
+    "AWS",
+    "Microsoft"
+  ],
+  "demand_profiles": [
+    "0.80",
+    "1.00",
+    "1.20",
+    "spike_sep14_18"
+  ],
+  "purchasing_plans": {
+    "all_on_demand": {
+      "AWS": "0",
+      "Microsoft": "0"
+    },
+    "reference_size": {
+      "AWS": "1.00",
+      "Microsoft": "1.00"
+    },
+    "mixed_aws75_azure100": {
+      "AWS": "0.75",
+      "Microsoft": "1.00"
+    }
+  },
+  "scaling_policies": [
+    "fixed_peak_calibration",
+    "fixed_p90_calibration",
+    "lag1_buffer_10pct",
+    "rolling7_max_buffer_10pct",
+    "ramp_limited_lag1",
+    "perfect_daily_oracle"
+  ],
+  "totals": {
+    "combined_scenarios": 72,
+    "provider_scenarios": 144,
+    "provider_day_rows": 11232,
+    "checks_passed": 23
+  },
+  "checks": [
+    {
+      "name": "original Day3 provider/day/policy count",
+      "passed": true,
+      "details": ""
+    },
+    {
+      "name": "Day3 180 combined policy outcomes",
+      "passed": true,
+      "details": ""
+    },
+    {
+      "name": "Day3 92-day original match all_on_demand 0.80",
+      "passed": true,
+      "details": "(Decimal('41629.3440'), Decimal('41629.34'))"
+    },
+    {
+      "name": "Day3 92-day original match all_on_demand 1.00",
+      "passed": true,
+      "details": "(Decimal('52036.6800'), Decimal('52036.68'))"
+    },
+    {
+      "name": "Day3 92-day original match all_on_demand 1.20",
+      "passed": true,
+      "details": "(Decimal('62444.0160'), Decimal('62444.02'))"
+    },
+    {
+      "name": "Day3 92-day original match reference_size 0.80",
+      "passed": true,
+      "details": "(Decimal('40789.0000'), Decimal('40789.00'))"
+    },
+    {
+      "name": "Day3 92-day original match reference_size 1.00",
+      "passed": true,
+      "details": "(Decimal('40789.0000'), Decimal('40789.00'))"
+    },
+    {
+      "name": "Day3 92-day original match reference_size 1.20",
+      "passed": true,
+      "details": "(Decimal('46931.2240'), Decimal('46931.22'))"
+    },
+    {
+      "name": "Day3 92-day original match mixed_aws75_azure100 0.80",
+      "passed": true,
+      "details": "(Decimal('32640.0420'), Decimal('32640.04'))"
+    },
+    {
+      "name": "Day3 92-day original match mixed_aws75_azure100 1.00",
+      "passed": true,
+      "details": "(Decimal('39014.8800'), Decimal('39014.88'))"
+    },
+    {
+      "name": "Day3 92-day original match mixed_aws75_azure100 1.20",
+      "passed": true,
+      "details": "(Decimal('49422.2160'), Decimal('49422.22'))"
+    },
+    {
+      "name": "72 combined comparisons",
+      "passed": true,
+      "details": "72"
+    },
+    {
+      "name": "144 provider comparisons",
+      "passed": true,
+      "details": "144"
+    },
+    {
+      "name": "11232 provider-day evaluations",
+      "passed": true,
+      "details": "11232"
+    },
+    {
+      "name": "each combined scenario has 78 evaluation days per provider",
+      "passed": true,
+      "details": ""
+    },
+    {
+      "name": "simulated cost never below perfect per-usage Day3 proxy",
+      "passed": true,
+      "details": ""
+    },
+    {
+      "name": "oracle benchmark has no emergency usage",
+      "passed": true,
+      "details": ""
+    },
+    {
+      "name": "fixed peak has zero resizing operations",
+      "passed": true,
+      "details": ""
+    },
+    {
+      "name": "all-on-demand 1x direct-usage Q3 comparison cost remains grounded",
+      "passed": true,
+      "details": ""
+    },
+    {
+      "name": "policy cost identities for every provider-day",
+      "passed": true,
+      "details": ""
+    },
+    {
+      "name": "no unserved demand, emergency covers every shortfall",
+      "passed": true,
+      "details": ""
+    },
+    {
+      "name": "three purchasing plans x four demand profiles x six scaler rules",
+      "passed": true,
+      "details": ""
+    },
+    {
+      "name": "all difference-vs-static calculations reconcile",
+      "passed": true,
+      "details": ""
+    }
+  ],
+  "winner_by_demand_and_plan": [
+    {
+      "demand_profile": "0.80",
+      "purchasing_plan": "all_on_demand",
+      "cheapest_tested_nonoracle_scaler": "lag1_buffer_10pct",
+      "simulation_total_usd": "38198.43",
+      "difference_vs_static_peak_usd": "787.22",
+      "emergency_provider_days": 0
+    },
+    {
+      "demand_profile": "0.80",
+      "purchasing_plan": "reference_size",
+      "cheapest_tested_nonoracle_scaler": "fixed_peak_calibration",
+      "simulation_total_usd": "34587.00",
+      "difference_vs_static_peak_usd": "0.00",
+      "emergency_provider_days": 0
+    },
+    {
+      "demand_profile": "0.80",
+      "purchasing_plan": "mixed_aws75_azure100",
+      "cheapest_tested_nonoracle_scaler": "lag1_buffer_10pct",
+      "simulation_total_usd": "27594.70",
+      "difference_vs_static_peak_usd": "1218.27",
+      "emergency_provider_days": 0
+    },
+    {
+      "demand_profile": "1.00",
+      "purchasing_plan": "all_on_demand",
+      "cheapest_tested_nonoracle_scaler": "lag1_buffer_10pct",
+      "simulation_total_usd": "47748.04",
+      "difference_vs_static_peak_usd": "984.02",
+      "emergency_provider_days": 0
+    },
+    {
+      "demand_profile": "1.00",
+      "purchasing_plan": "reference_size",
+      "cheapest_tested_nonoracle_scaler": "fixed_peak_calibration",
+      "simulation_total_usd": "34587.00",
+      "difference_vs_static_peak_usd": "0.00",
+      "emergency_provider_days": 0
+    },
+    {
+      "demand_profile": "1.00",
+      "purchasing_plan": "mixed_aws75_azure100",
+      "cheapest_tested_nonoracle_scaler": "lag1_buffer_10pct",
+      "simulation_total_usd": "33248.24",
+      "difference_vs_static_peak_usd": "4448.62",
+      "emergency_provider_days": 7
+    },
+    {
+      "demand_profile": "1.20",
+      "purchasing_plan": "all_on_demand",
+      "cheapest_tested_nonoracle_scaler": "lag1_buffer_10pct",
+      "simulation_total_usd": "57297.64",
+      "difference_vs_static_peak_usd": "1180.83",
+      "emergency_provider_days": 0
+    },
+    {
+      "demand_profile": "1.20",
+      "purchasing_plan": "reference_size",
+      "cheapest_tested_nonoracle_scaler": "lag1_buffer_10pct",
+      "simulation_total_usd": "39547.11",
+      "difference_vs_static_peak_usd": "4786.30",
+      "emergency_provider_days": 0
+    },
+    {
+      "demand_profile": "1.20",
+      "purchasing_plan": "mixed_aws75_azure100",
+      "cheapest_tested_nonoracle_scaler": "lag1_buffer_10pct",
+      "simulation_total_usd": "42782.72",
+      "difference_vs_static_peak_usd": "4660.55",
+      "emergency_provider_days": 7
+    },
+    {
+      "demand_profile": "spike_sep14_18",
+      "purchasing_plan": "all_on_demand",
+      "cheapest_tested_nonoracle_scaler": "lag1_buffer_10pct",
+      "simulation_total_usd": "49846.83",
+      "difference_vs_static_peak_usd": "172.52",
+      "emergency_provider_days": 2
+    },
+    {
+      "demand_profile": "spike_sep14_18",
+      "purchasing_plan": "reference_size",
+      "cheapest_tested_nonoracle_scaler": "fixed_peak_calibration",
+      "simulation_total_usd": "35874.29",
+      "difference_vs_static_peak_usd": "0.00",
+      "emergency_provider_days": 10
+    },
+    {
+      "demand_profile": "spike_sep14_18",
+      "purchasing_plan": "mixed_aws75_azure100",
+      "cheapest_tested_nonoracle_scaler": "lag1_buffer_10pct",
+      "simulation_total_usd": "35364.75",
+      "difference_vs_static_peak_usd": "3619.40",
+      "emergency_provider_days": 8
+    }
+  ],
+  "warnings": [
+    "All billing data and original provider prices are 100% synthetic.",
+    "Capacity is a list-rate spend proxy rather than actual vCPU, RAM or commitment entitlement.",
+    "Evaluated results cover 78 days after 14 days of calibration, not the full 92-day Day 3 quarter.",
+    "Savings vs static_peak are hypothetical idle-capacity avoidance, NOT incremental reductions in existing invoiced spending.",
+    "Pay-for-exact-usage Day 3 reference is lower than every provisioning policy by construction.",
+    "Emergency capacity assumes 100% availability; cannot certify availability or performance.",
+    "No real contract resizing or supplier-specific price commitments validated.",
+    "Gitika MySQL/dbt and forecasts have not been executed or integrated."
+  ]
+}
