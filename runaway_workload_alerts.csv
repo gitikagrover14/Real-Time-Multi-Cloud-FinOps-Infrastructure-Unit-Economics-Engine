@@ -1,0 +1,6 @@
+charge_period_start,provider_name,service_name,billed_cost,baseline,threshold,runaway_alert
+2026-09-14,AWS,Amazon Simple Storage Service,621.3,222.4442857142857,333.6664285714286,True
+2026-09-15,AWS,Amazon Simple Storage Service,901.49,279.47714285714284,419.2157142857143,True
+2026-09-16,AWS,Amazon Simple Storage Service,1379.6799999999998,376.65000000000003,564.975,True
+2026-09-17,AWS,Amazon Simple Storage Service,2198.52,541.9685714285714,812.952857142857,True
+2026-09-18,AWS,Amazon Simple Storage Service,3531.73,824.4171428571428,1236.6257142857144,True
