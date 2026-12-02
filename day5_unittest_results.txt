@@ -1,0 +1,33 @@
+test_60_realistic_candidates (test_week3_day5_optimization.OptimizationTests.test_60_realistic_candidates) ... ok
+test_72_scenarios (test_week3_day5_optimization.OptimizationTests.test_72_scenarios) ... ok
+test_correct_demand_profiles (test_week3_day5_optimization.OptimizationTests.test_correct_demand_profiles) ... ok
+test_cost_saving_baseline_correct (test_week3_day5_optimization.OptimizationTests.test_cost_saving_baseline_correct) ... ok
+test_fixed_comparator_reconciles (test_week3_day5_optimization.OptimizationTests.test_fixed_comparator_reconciles) ... ok
+test_higher_demand_100pct_commitment (test_week3_day5_optimization.OptimizationTests.test_higher_demand_100pct_commitment) ... ok
+test_historical_cheapest_policy (test_week3_day5_optimization.OptimizationTests.test_historical_cheapest_policy) ... ok
+test_historical_no_emergency_option (test_week3_day5_optimization.OptimizationTests.test_historical_no_emergency_option) ... ok
+test_input_rejects_missing_scenario (test_week3_day5_optimization.OptimizationTests.test_input_rejects_missing_scenario) ... ok
+test_input_rejects_tamper (test_week3_day5_optimization.OptimizationTests.test_input_rejects_tamper) ... ok
+test_minimax_retains_15_candidates (test_week3_day5_optimization.OptimizationTests.test_minimax_retains_15_candidates) ... ok
+test_nan_rejected (test_week3_day5_optimization.OptimizationTests.test_nan_rejected) ... ok
+test_output_generation (test_week3_day5_optimization.OptimizationTests.test_output_generation) ... ok
+test_pareto_no_dominated_candidates (test_week3_day5_optimization.OptimizationTests.test_pareto_no_dominated_candidates) ... ok
+test_penalty_switches_historical_policy (test_week3_day5_optimization.OptimizationTests.test_penalty_switches_historical_policy) ... ok
+test_penalty_switches_spike_policy (test_week3_day5_optimization.OptimizationTests.test_penalty_switches_spike_policy) ... ok
+test_source_full_grid (test_week3_day5_optimization.OptimizationTests.test_source_full_grid) ... ok
+test_spike_has_no_zero_emergency_policy (test_week3_day5_optimization.OptimizationTests.test_spike_has_no_zero_emergency_policy) ... ok
+test_unattainable_oracle_not_recommended (test_week3_day5_optimization.OptimizationTests.test_unattainable_oracle_not_recommended) ... ok
+
+----------------------------------------------------------------------
+Ran 19 tests in 0.010s
+
+OK
+Day 5 72 scenarios 27 checks PASS; outputs in /tmp/tmpl9_diqan
+0.80 lowest_modeled_cost_nonoracle feasible mixed_aws75_azure100 lag1_buffer_10pct 27594.70 0
+0.80 lowest_cost_zero_emergency feasible mixed_aws75_azure100 lag1_buffer_10pct 27594.70 0
+1.00 lowest_modeled_cost_nonoracle feasible mixed_aws75_azure100 lag1_buffer_10pct 33248.24 7
+1.00 lowest_cost_zero_emergency feasible mixed_aws75_azure100 rolling7_max_buffer_10pct 34165.03 0
+1.20 lowest_modeled_cost_nonoracle feasible reference_size lag1_buffer_10pct 39547.11 0
+1.20 lowest_cost_zero_emergency feasible reference_size lag1_buffer_10pct 39547.11 0
+spike_sep14_18 lowest_modeled_cost_nonoracle feasible mixed_aws75_azure100 lag1_buffer_10pct 35364.75 8
+spike_sep14_18 lowest_cost_zero_emergency no_tested_policy_meets_constraint    

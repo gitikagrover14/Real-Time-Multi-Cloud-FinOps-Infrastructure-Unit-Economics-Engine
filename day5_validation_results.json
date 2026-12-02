@@ -1,0 +1,150 @@
+{
+  "project": "FinOps Week 3 Day 5 \u2013 Cost Savings and Optimization",
+  "source": "FinOps Week 3 Day 4 scaling_policy_results (synthetic 78-day evaluation, not invoiced actuals)",
+  "source_file": "data/taeyun/week3/day4_scaling_policy_results.csv",
+  "source_sha256": "025532581f9e95c1f5f634f0cb6d28abbba82811c6481caac68bfa0ceb09a830",
+  "evaluation": "2026-07-15 to 2026-09-30 (78 days); calibration 2026-07-01 to 2026-07-14 (14 days)",
+  "scenario_count": 72,
+  "operational_scenario_count": 60,
+  "tests_passed": 27,
+  "tests_total": 27,
+  "checks": [
+    {
+      "name": "72 Day 4 aggregate scenarios",
+      "passed": true,
+      "details": "72"
+    },
+    {
+      "name": "Unique scenario keys",
+      "passed": true,
+      "details": ""
+    },
+    {
+      "name": "Full scenario grid",
+      "passed": true,
+      "details": ""
+    },
+    {
+      "name": "No negative costs, amounts, or operational counts",
+      "passed": true,
+      "details": ""
+    },
+    {
+      "name": "78-day plan coverage source metadata",
+      "passed": true,
+      "details": ""
+    },
+    {
+      "name": "Cost components reconcile within cent",
+      "passed": true,
+      "details": ""
+    },
+    {
+      "name": "Required residual and committed costs reconcile to exact Day3 usage",
+      "passed": true,
+      "details": ""
+    },
+    {
+      "name": "Day4 fixed-peak differences match cost identities",
+      "passed": true,
+      "details": ""
+    },
+    {
+      "name": "Day4 extra cost over exact usage matches source",
+      "passed": true,
+      "details": ""
+    },
+    {
+      "name": "Fixed peak comparator points to same-profile same-plan row",
+      "passed": true,
+      "details": ""
+    },
+    {
+      "name": "Oracle has no emergency provider-days",
+      "passed": true,
+      "details": ""
+    },
+    {
+      "name": "Recognized commitment is invariant to scaling policy in same plan and demand",
+      "passed": true,
+      "details": ""
+    },
+    {
+      "name": "On-demand fixed-peak is positive in every demand scenario",
+      "passed": true,
+      "details": ""
+    },
+    {
+      "name": "Common all-on-demand exact-usage reference is stable across scaling policies",
+      "passed": true,
+      "details": ""
+    },
+    {
+      "name": "Nonoracle provisioned-capacity costs not below same-plan exact-usage reference",
+      "passed": true,
+      "details": ""
+    },
+    {
+      "name": "72 scored scenarios",
+      "passed": true
+    },
+    {
+      "name": "16 rule-based selection records",
+      "passed": true
+    },
+    {
+      "name": "16 risk-penalty selection records",
+      "passed": true
+    },
+    {
+      "name": "15 cross-profile procurement-scaling policies assessed",
+      "passed": true
+    },
+    {
+      "name": "0.8x 1.0x 1.2x all have zero-emergency feasible policy",
+      "passed": true
+    },
+    {
+      "name": "Spike has NO zero-emergency nonoracle solution",
+      "passed": true
+    },
+    {
+      "name": "Oracle excluded from operational recommendations",
+      "passed": true
+    },
+    {
+      "name": "Oracle excluded from risk sensitivity",
+      "passed": true
+    },
+    {
+      "name": "Cost bridge consistent on scored scenarios",
+      "passed": true
+    },
+    {
+      "name": "Nonempty nondominated set for every demand profile",
+      "passed": true
+    },
+    {
+      "name": "All reliability penalty selections use enumerated candidates",
+      "passed": true
+    },
+    {
+      "name": "Every feasible recommendation maps to a source scenario at the recorded cost",
+      "passed": true
+    }
+  ],
+  "hypotheses": [
+    "fictitious AWS/Azure list-price-equivalent capacity",
+    "fixed commitments hypothetically selectable; not cancellable in reality",
+    "emergency capacity always available at Day4 assumed 25% premium",
+    "Day4 assumed 2% rescaling overhead, not provider terms",
+    "Reliability penalty is incremental sensitivity only, not cash spend"
+  ],
+  "caveats": [
+    "Dollar differences are modeled and are NOT realized/cloud invoice savings",
+    "Do not combine with whole-cloud billed-cost forecasts without common scope/cost basis",
+    "Perfect-daily oracle is hindsight benchmark, excluded from recommendations",
+    "For spike profile no tested implementable scaler avoids emergency-capacity use",
+    "Policy regret is computed over four separate scenarios, not time-weighted actual probabilities"
+  ]
+}

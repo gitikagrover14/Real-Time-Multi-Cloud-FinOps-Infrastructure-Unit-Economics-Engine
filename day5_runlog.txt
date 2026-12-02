@@ -1,0 +1,9 @@
+Day 5 72 scenarios 27 checks PASS; outputs in /mnt/data/FinOps_Week3_Day5_Taeyun/outputs/taeyun/week3
+0.80 lowest_modeled_cost_nonoracle feasible mixed_aws75_azure100 lag1_buffer_10pct 27594.70 0
+0.80 lowest_cost_zero_emergency feasible mixed_aws75_azure100 lag1_buffer_10pct 27594.70 0
+1.00 lowest_modeled_cost_nonoracle feasible mixed_aws75_azure100 lag1_buffer_10pct 33248.24 7
+1.00 lowest_cost_zero_emergency feasible mixed_aws75_azure100 rolling7_max_buffer_10pct 34165.03 0
+1.20 lowest_modeled_cost_nonoracle feasible reference_size lag1_buffer_10pct 39547.11 0
+1.20 lowest_cost_zero_emergency feasible reference_size lag1_buffer_10pct 39547.11 0
+spike_sep14_18 lowest_modeled_cost_nonoracle feasible mixed_aws75_azure100 lag1_buffer_10pct 35364.75 8
+spike_sep14_18 lowest_cost_zero_emergency no_tested_policy_meets_constraint    

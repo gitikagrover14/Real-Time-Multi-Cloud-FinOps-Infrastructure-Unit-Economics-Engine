@@ -1,0 +1,16 @@
+purchasing_plan,scaling_policy,max_cost_regret_across_profiles_usd,sum_cost_regret_across_profiles_usd,max_emergency_provider_days,total_emergency_provider_days_across_profiles,regret_method
+mixed_aws75_azure100,lag1_buffer_10pct,3235.61,3235.61,8,22,Scenario-wise gap to cheapest tested non-oracle policy; no scenario probabilities
+mixed_aws75_azure100,ramp_limited_lag1,3370.46,3904.31,14,26,Scenario-wise gap to cheapest tested non-oracle policy; no scenario probabilities
+mixed_aws75_azure100,rolling7_max_buffer_10pct,4410.51,8483.70,2,2,Scenario-wise gap to cheapest tested non-oracle policy; no scenario probabilities
+reference_size,lag1_buffer_10pct,6992.30,8952.64,2,2,Scenario-wise gap to cheapest tested non-oracle policy; no scenario probabilities
+reference_size,rolling7_max_buffer_10pct,6992.30,11064.04,2,2,Scenario-wise gap to cheapest tested non-oracle policy; no scenario probabilities
+reference_size,fixed_peak_calibration,6992.30,13626.90,10,10,Scenario-wise gap to cheapest tested non-oracle policy; no scenario probabilities
+reference_size,fixed_p90_calibration,6992.30,13626.90,10,10,Scenario-wise gap to cheapest tested non-oracle policy; no scenario probabilities
+reference_size,ramp_limited_lag1,6992.30,9057.00,10,10,Scenario-wise gap to cheapest tested non-oracle policy; no scenario probabilities
+mixed_aws75_azure100,fixed_peak_calibration,7896.16,17182.45,10,10,Scenario-wise gap to cheapest tested non-oracle policy; no scenario probabilities
+mixed_aws75_azure100,fixed_p90_calibration,7896.16,17182.45,10,10,Scenario-wise gap to cheapest tested non-oracle policy; no scenario probabilities
+all_on_demand,lag1_buffer_10pct,17750.53,57336.14,2,2,Scenario-wise gap to cheapest tested non-oracle policy; no scenario probabilities
+all_on_demand,ramp_limited_lag1,17764.33,57557.08,4,4,Scenario-wise gap to cheapest tested non-oracle policy; no scenario probabilities
+all_on_demand,fixed_peak_calibration,18931.36,60460.73,10,10,Scenario-wise gap to cheapest tested non-oracle policy; no scenario probabilities
+all_on_demand,fixed_p90_calibration,18931.36,60460.73,10,10,Scenario-wise gap to cheapest tested non-oracle policy; no scenario probabilities
+all_on_demand,rolling7_max_buffer_10pct,19208.43,64204.68,2,2,Scenario-wise gap to cheapest tested non-oracle policy; no scenario probabilities

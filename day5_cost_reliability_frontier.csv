@@ -1,0 +1,8 @@
+demand_profile,purchasing_plan,scaling_policy,cost_78d_usd,emergency_provider_days,resizing_operations,definition
+0.80,mixed_aws75_azure100,lag1_buffer_10pct,27594.70,0,9,Not dominated on simulated cost and emergency provider-days; resize count not a dominance criterion
+1.00,mixed_aws75_azure100,lag1_buffer_10pct,33248.24,7,22,Not dominated on simulated cost and emergency provider-days; resize count not a dominance criterion
+1.00,mixed_aws75_azure100,rolling7_max_buffer_10pct,34165.03,0,1,Not dominated on simulated cost and emergency provider-days; resize count not a dominance criterion
+1.00,mixed_aws75_azure100,ramp_limited_lag1,33414.44,6,36,Not dominated on simulated cost and emergency provider-days; resize count not a dominance criterion
+1.20,reference_size,lag1_buffer_10pct,39547.11,0,9,Not dominated on simulated cost and emergency provider-days; resize count not a dominance criterion
+spike_sep14_18,reference_size,lag1_buffer_10pct,35986.33,2,4,Not dominated on simulated cost and emergency provider-days; resize count not a dominance criterion
+spike_sep14_18,mixed_aws75_azure100,lag1_buffer_10pct,35364.75,8,24,Not dominated on simulated cost and emergency provider-days; resize count not a dominance criterion
