@@ -1,0 +1,4 @@
+provider_name,service_name,resource_id,total_records,total_billed_cost,total_usage,charge_types,orphan_candidate
+Microsoft,Virtual Machines,/subscriptions/00000000-0000-0000-0000-0000000a0001/resourceGroups/nw-analytics/providers/Microsoft.Compute/virtualMachines/nw-ana-vm-01,92,0.0,2208.0,1,True
+Microsoft,Virtual Machines,/subscriptions/00000000-0000-0000-0000-0000000a0001/resourceGroups/nw-analytics/providers/Microsoft.Compute/virtualMachines/nw-ana-vm-02,92,0.0,2208.0,1,True
+Microsoft,Virtual Machines,/subscriptions/00000000-0000-0000-0000-0000000a0001/resourceGroups/nw-analytics/providers/Microsoft.Compute/virtualMachines/nw-ana-vm-03,92,0.0,2208.0,1,True
