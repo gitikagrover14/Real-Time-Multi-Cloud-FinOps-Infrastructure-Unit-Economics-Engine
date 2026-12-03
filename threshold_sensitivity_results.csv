@@ -1,0 +1,4 @@
+Configuration,Total Alerts
+Original: 2 STD + 25%,5
+Moderate: 2.5 STD + 30%,4
+Strict: 3 STD + 40%,3
