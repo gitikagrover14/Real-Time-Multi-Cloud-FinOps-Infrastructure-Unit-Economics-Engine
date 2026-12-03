@@ -1,0 +1,5 @@
+Scenario,Simulated Spending,Baseline Spending,Percentage Increase,Alert Triggered
+Normal Spending,1802.12,1716.31,5.0,False
+Moderate Increase,2231.2,1716.31,30.0,True
+High Increase,2746.09,1716.31,60.0,True
+Severe Increase,3432.61,1716.31,100.0,True
