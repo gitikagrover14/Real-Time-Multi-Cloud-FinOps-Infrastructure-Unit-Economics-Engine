@@ -1,0 +1,10 @@
+quarter,forecast_band,quarter_days,whole_cloud_usage_billed_forecast_usd,whole_cloud_usage_billed_per_day_usd,relative_demand_stress_index,method
+2026Q4,lower,92,151398.35,1645.63,0.764420,quarter-average forecast normalized to Q4 central daily average; transferred to AWS/Azure eligible list-cost demand as an ASSUMPTION
+2026Q4,central,92,198056.62,2152.79,1.000000,quarter-average forecast normalized to Q4 central daily average; transferred to AWS/Azure eligible list-cost demand as an ASSUMPTION
+2026Q4,upper,92,244842.35,2661.33,1.236224,quarter-average forecast normalized to Q4 central daily average; transferred to AWS/Azure eligible list-cost demand as an ASSUMPTION
+2027Q1,lower,90,181131.93,2012.58,0.934869,quarter-average forecast normalized to Q4 central daily average; transferred to AWS/Azure eligible list-cost demand as an ASSUMPTION
+2027Q1,central,90,226755.84,2519.51,1.170346,quarter-average forecast normalized to Q4 central daily average; transferred to AWS/Azure eligible list-cost demand as an ASSUMPTION
+2027Q1,upper,90,272273.53,3025.26,1.405275,quarter-average forecast normalized to Q4 central daily average; transferred to AWS/Azure eligible list-cost demand as an ASSUMPTION
+2027Q2,lower,91,216530.85,2379.46,1.105292,quarter-average forecast normalized to Q4 central daily average; transferred to AWS/Azure eligible list-cost demand as an ASSUMPTION
+2027Q2,central,91,262855.77,2888.52,1.341759,quarter-average forecast normalized to Q4 central daily average; transferred to AWS/Azure eligible list-cost demand as an ASSUMPTION
+2027Q2,upper,91,308925.50,3394.79,1.576924,quarter-average forecast normalized to Q4 central daily average; transferred to AWS/Azure eligible list-cost demand as an ASSUMPTION

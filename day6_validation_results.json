@@ -1,110 +1,153 @@
 {
-  "input_cleaned_file": "focus_cleaned_2026-q3.csv",
-  "input_original_file": "focus_exercise_2026-q3.csv",
-  "source_sha256": "c32627c2e75fcc1f8e5508f56c4683c7a4f1c14024c3500303f3ff571ed1f0e2",
-  "rows": 4433,
-  "columns": 26,
-  "status_counts": {
-    "absent": 10,
-    "valid": 4423
+  "task": "Week 3 Day 6: Scenario Validation, Sensitivity Analysis and Forecast Integration",
+  "execution_type": "Independent local reproduction; NOT executed against remote MySQL/dbt or the forecast model runtime",
+  "evaluation": "78-day July 15\u2013Sep 30, 2026 replay, with 14-day July 1\u201314 calibration",
+  "source_sha256": {
+    "focus_exercise_2026-q3.csv": "4ffabf3c733316096f496d3c9b19047d6ed5bf62a2cc3413be227f08dfc6265c",
+    "day3_daily_scenario_detail.csv": "fd836a4563121873b201adad304c2a17498683003dcc2da6d83d5fa69c00e863",
+    "day4_scaling_policy_results.csv": "025532581f9e95c1f5f634f0cb6d28abbba82811c6481caac68bfa0ceb09a830",
+    "day5_scenario_scorecard.csv": "4965813cd89977cc81bcd2dedff3d1b075a62eb967626425c24550c59ab5a6cb",
+    "gitika_quarterly_spending_forecast_snapshot.csv": "fb9887747082472c028b3c0d7c43199dfdf0add7309e7c3148114cb77b9bfc8d"
   },
-  "missing_by_charge": {
-    "Adjustment": 0,
-    "Credit": 1,
-    "Purchase": 0,
-    "Tax": 9,
-    "Usage": 0
+  "gitika_forecast_reference": {
+    "repo": "gitikagrover14/Real-Time-Multi-Cloud-FinOps-Infrastructure-Unit-Economics-Engine",
+    "filename": "quarterly_spending_forecast.csv",
+    "git_blob_sha": "7268d334b0b154bf470482eb3f5af5387f8b0cbb"
   },
-  "provider_status": {
-    "AWS": {
-      "valid": 2671,
-      "absent": 4,
-      "invalid": 0,
-      "incomplete": 0
+  "q3_financial_reconciliation": {
+    "records": "4433",
+    "billed": "332678.83",
+    "effective": "213887.47",
+    "usage_billed": "163606.49",
+    "usage_effective": "197534.13",
+    "usage_records": "4418"
+  },
+  "counts": {
+    "day4_day5_baseline_regression": 72,
+    "sensitivity_scenarios": 1620,
+    "assumption_policy_choices": 324,
+    "forecast_indices": 9,
+    "forecast_stress_scenarios": 135,
+    "forecast_policy_choices": 27
+  },
+  "tests_passed": 21,
+  "tests_total": 21,
+  "checks": [
+    {
+      "name": "Exact raw billing record count",
+      "passed": true,
+      "details": "4433"
     },
-    "Google Cloud": {
-      "valid": 828,
-      "absent": 3,
-      "invalid": 0,
-      "incomplete": 0
+    {
+      "name": "All-charge billed cost exact",
+      "passed": true,
+      "details": "332678.83"
     },
-    "Microsoft": {
-      "valid": 924,
-      "absent": 3,
-      "invalid": 0,
-      "incomplete": 0
+    {
+      "name": "All-charge effective cost exact",
+      "passed": true,
+      "details": "213887.47"
+    },
+    {
+      "name": "Usage-only billed cost matches Gitika historical source",
+      "passed": true,
+      "details": "163606.49"
+    },
+    {
+      "name": "Usage-only effective cost matches Gitika historical source",
+      "passed": true,
+      "details": "197534.13"
+    },
+    {
+      "name": "92-day source and 5520 Day3 daily series",
+      "passed": true,
+      "details": "60"
+    },
+    {
+      "name": "All 72 Day4 and Day5 scenarios reproduce to <= $0.03",
+      "passed": true,
+      "details": ""
+    },
+    {
+      "name": "Complete stress parameter grid: 1620 scenario combinations",
+      "passed": true,
+      "details": "1620"
+    },
+    {
+      "name": "No perfect-information oracle in operational scenarios",
+      "passed": true,
+      "details": ""
+    },
+    {
+      "name": "All sensitivity costs nonnegative",
+      "passed": true,
+      "details": ""
+    },
+    {
+      "name": "Higher emergency-price multiplier never lowers same-policy cost",
+      "passed": true,
+      "details": ""
+    },
+    {
+      "name": "Higher resize-fee rate never lowers same-policy cost",
+      "passed": true,
+      "details": ""
+    },
+    {
+      "name": "324 parameter-grid decision rows",
+      "passed": true,
+      "details": "324"
+    },
+    {
+      "name": "Nine forecast stress indexes",
+      "passed": true,
+      "details": "9"
+    },
+    {
+      "name": "Forecast central growth rises across Q4, Q1, Q2",
+      "passed": true,
+      "details": ""
+    },
+    {
+      "name": "Forecast bands are lower < central < upper",
+      "passed": true,
+      "details": ""
+    },
+    {
+      "name": "135 quarter-band model stress simulations",
+      "passed": true,
+      "details": "135"
+    },
+    {
+      "name": "Forecast stress costs remain nonnegative",
+      "passed": true,
+      "details": ""
+    },
+    {
+      "name": "27 forecast stress decision rows",
+      "passed": true,
+      "details": "27"
+    },
+    {
+      "name": "No future row labeled as actual cloud savings",
+      "passed": true,
+      "details": ""
+    },
+    {
+      "name": "All 1620 cost components reconcile",
+      "passed": true,
+      "details": ""
     }
-  },
-  "charge_status": {
-    "Adjustment": {
-      "valid": 1,
-      "absent": 0,
-      "invalid": 0,
-      "incomplete": 0
-    },
-    "Credit": {
-      "valid": 0,
-      "absent": 1,
-      "invalid": 0,
-      "incomplete": 0
-    },
-    "Purchase": {
-      "valid": 4,
-      "absent": 0,
-      "invalid": 0,
-      "incomplete": 0
-    },
-    "Tax": {
-      "valid": 0,
-      "absent": 9,
-      "invalid": 0,
-      "incomplete": 0
-    },
-    "Usage": {
-      "valid": 4418,
-      "absent": 0,
-      "invalid": 0,
-      "incomplete": 0
-    }
-  },
-  "original_totals": {
-    "ListCost": "384715.51",
-    "ContractedCost": "384715.51",
-    "BilledCost": "332678.83",
-    "EffectiveCost": "213887.47",
-    "PricingQuantity": "174853167.4731"
-  },
-  "cleaned_totals": {
-    "ListCost": "384715.51",
-    "ContractedCost": "384715.51",
-    "BilledCost": "332678.83",
-    "EffectiveCost": "213887.47",
-    "PricingQuantity": "174853167.4731"
-  },
-  "checks": {
-    "row_count_preserved": true,
-    "schema_and_order_preserved": true,
-    "no_exact_cleaned_duplicates": true,
-    "cost_and_quantity_totals_reconcile": true,
-    "all_usage_rows_tagged": true,
-    "all_nonempty_tags_valid_team_and_env": true,
-    "cost_currency_consistent": true,
-    "all_charge_periods_parseable": true
-  },
-  "all_checks_pass": true,
-  "team_distribution": {
-    "analytics": 924,
-    "checkout": 1339,
-    "data-eng": 276,
-    "ml-platform": 552,
-    "ml-research": 92,
-    "platform": 508,
-    "search": 364,
-    "web": 368
-  },
-  "environment_distribution": {
-    "dev": 276,
-    "prod": 3871,
-    "staging": 276
-  }
+  ],
+  "critical_scope_notes": [
+    "Gitika trained on total usage-only BilledCost from AWS, Microsoft and Google Cloud ($163,606.49 Q3), not total all-charge BilledCost ($332,678.83)",
+    "Taeyun model covers selected AWS + Microsoft workloads at synthetic list-price-equivalent capacity demand, not all-cloud billed dollars",
+    "Quarterly forecast averages are normalized to Q4 2026 central and transferred to AWS+Azure eligible demand as an illustrative assumption only",
+    "Every future quarter is simulated as the same 78-day Q3 historical demand pattern with a changed demand index (not a genuine future horizon cost forecast)",
+    "Forecast lower/upper are NOT calibrated scenario probabilities",
+    "Fixed purchased commitment fractions assumed selectable; cannot cancel existing annual purchase",
+    "No real autoscaling capacity units, SLAs, pricing quotes or utilization measurements; no guaranteed realized savings",
+    "Gitika future forecast output is usage-only billed-cost based; do not directly add or subtract it from modeled scenario costs",
+    "Emergency capacity assumes instant availability and a hypothetical premium; does not measure real service-level reliability"
+  ]
 }

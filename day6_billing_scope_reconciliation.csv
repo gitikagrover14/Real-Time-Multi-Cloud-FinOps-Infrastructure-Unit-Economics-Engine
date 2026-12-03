@@ -1,0 +1,7 @@
+charge_category,row_count,billed_cost_usd,effective_cost_usd,forecast_training_target_included
+Adjustment,1,-312.40,-312.40,no
+Credit,1,-2500.00,-2500.00,no
+Purchase,4,152719.00,0.00,no
+Tax,9,19165.74,19165.74,no
+Usage,4418,163606.49,197534.13,yes
+TOTAL,4433,332678.83,213887.47,no

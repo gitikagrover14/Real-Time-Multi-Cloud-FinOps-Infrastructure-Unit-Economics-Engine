@@ -1,0 +1,22 @@
+test_all_21_validation_checks_pass (test_week3_day6_validation_integration.TestDay6.test_all_21_validation_checks_pass) ... ok
+test_baseline_neutral_case_matches_prior_model (test_week3_day6_validation_integration.TestDay6.test_baseline_neutral_case_matches_prior_model) ... ok
+test_bill_scope_difference (test_week3_day6_validation_integration.TestDay6.test_bill_scope_difference) ... ok
+test_cost_component_additivity (test_week3_day6_validation_integration.TestDay6.test_cost_component_additivity) ... ok
+test_day3_daily_source_coverage (test_week3_day6_validation_integration.TestDay6.test_day3_daily_source_coverage) ... ok
+test_day4_day5_baselines_reproduced (test_week3_day6_validation_integration.TestDay6.test_day4_day5_baselines_reproduced) ... ok
+test_day4_model_globals_are_restored (test_week3_day6_validation_integration.TestDay6.test_day4_model_globals_are_restored) ... ok
+test_demand_risk_tradeoff_identified (test_week3_day6_validation_integration.TestDay6.test_demand_risk_tradeoff_identified) ... ok
+test_duplicate_forecast_quarters_rejected (test_week3_day6_validation_integration.TestDay6.test_duplicate_forecast_quarters_rejected) ... ok
+test_forecast_index_monotonic (test_week3_day6_validation_integration.TestDay6.test_forecast_index_monotonic) ... ok
+test_full_coverage_forecast_recommendations (test_week3_day6_validation_integration.TestDay6.test_full_coverage_forecast_recommendations) ... ok
+test_negative_or_invalid_forecast_rejected (test_week3_day6_validation_integration.TestDay6.test_negative_or_invalid_forecast_rejected) ... ok
+test_no_implied_future_cost_forecast (test_week3_day6_validation_integration.TestDay6.test_no_implied_future_cost_forecast) ... ok
+test_no_oracle_and_scenario_count (test_week3_day6_validation_integration.TestDay6.test_no_oracle_and_scenario_count) ... ok
+test_regression_detects_tampered_day4_cost (test_week3_day6_validation_integration.TestDay6.test_regression_detects_tampered_day4_cost) ... ok
+test_scaling_costs_change_under_growth (test_week3_day6_validation_integration.TestDay6.test_scaling_costs_change_under_growth) ... ok
+test_sensitivity_grid_and_uniqueness (test_week3_day6_validation_integration.TestDay6.test_sensitivity_grid_and_uniqueness) ... ok
+
+----------------------------------------------------------------------
+Ran 17 tests in 0.184s
+
+OK
