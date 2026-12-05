@@ -1,0 +1,5 @@
+workstream,checks_passed,checks_total,result,evidence_path
+Day 3 what-if simulation,23,23,PASS,outputs/taeyun/week3/day3_validation_results.json
+Day 4 dynamic scaling,23,23,PASS,outputs/taeyun/week3/day4_scaling_validation.json
+Day 5 cost optimization,27,27,PASS,outputs/taeyun/week3/day5_validation_results.json
+Day 6 forecast bridge,21,21,PASS,outputs/taeyun/week3/day6_validation_results.json
