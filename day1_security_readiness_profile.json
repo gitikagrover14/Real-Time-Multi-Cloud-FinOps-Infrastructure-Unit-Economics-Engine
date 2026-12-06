@@ -1,0 +1,58 @@
+{
+  "source_file": "focus_cleaned_2026-q3.csv",
+  "source_sha256": "c32627c2e75fcc1f8e5508f56c4683c7a4f1c14024c3500303f3ff571ed1f0e2",
+  "source_columns": 26,
+  "source_rows": 4433,
+  "exact_duplicate_rows": 0,
+  "provider_record_counts": {
+    "AWS": 2675,
+    "Google Cloud": 831,
+    "Microsoft": 927
+  },
+  "distinct_tenant_scopes": 10,
+  "distinct_team_tags": 8,
+  "team_tag_counts": {
+    "analytics": 924,
+    "checkout": 1339,
+    "data-eng": 276,
+    "ml-platform": 552,
+    "ml-research": 92,
+    "platform": 508,
+    "search": 364,
+    "web": 368
+  },
+  "environment_tag_counts": {
+    "dev": 276,
+    "prod": 3871,
+    "staging": 276
+  },
+  "tag_status_counts": {
+    "MISSING": 10,
+    "VALID": 4423
+  },
+  "missing_subaccount_rows": 9,
+  "distinct_source_tenant_team_scopes_including_untagged": 19,
+  "proposed_tagged_cost_center_scopes": 15,
+  "unique_cost_center_dimension_members_including_unallocated": 16,
+  "blocked_unallocated_source_scopes": 4,
+  "unallocated_records": 10,
+  "unallocated_billed_cost_usd": "16665.74",
+  "unallocated_effective_cost_usd": "16665.74",
+  "mixed_team_tenant_scopes": 5,
+  "cost_totals_usd": {
+    "ListCost": "384715.51",
+    "ContractedCost": "384715.51",
+    "BilledCost": "332678.83",
+    "EffectiveCost": "213887.47"
+  },
+  "covered_by_generated_mapping": 4433,
+  "mapping_keys_unique_per_tagged_scope": true,
+  "source_currency_values": [
+    "USD"
+  ],
+  "all_generated_access_grants": 0,
+  "access_policy_status": "PROPOSED_ONLY_NOT_DEPLOYED",
+  "owner_approval_status": "PENDING",
+  "evidence": "local CSV inspection; Gitika live Power BI/MySQL access not tested",
+  "schema_note": "The team tag is not an authoritative department/cost-center mapping."
+}

@@ -1,0 +1,13 @@
+TestId,PrincipalScenario,RequestedAccess,Expected,ControlPurpose
+T01,Unknown UPN,No entitlement,DENY,Default deny
+T02,Approved analyst,Assigned tenant+team scope,ALLOW,Exact center match only
+T03,Approved analyst,Different team in same tenant,DENY,Tenant-only filter insufficient
+T04,Approved analyst,Same team in another tenant,DENY,Scope includes tenant
+T05,Inactive assignment,Any center,DENY,Inactive overrides mapping
+T06,Pending assignment,Any center,DENY,Approval is required
+T07,Approved manager,Two approved centers,ALLOW,Multiple grants union
+T08,Unallocated charge,Standard analyst or manager,DENY,Finance review required
+T09,Approved finance executive,Unallocated charge,PENDING,"Requires explicit, separate permission"
+T10,Dashboard viewer,Historical fact filtered but totals from separate forecast CSV,DENY,Separate model/table needs RLS or admin-only access
+T11,Workspace Contributor,RLS-only protection assumed,FAIL,Power BI RLS bypass risk; Viewer required
+T12,Unauthorized user,Access through drill-through/export/Build,DENY,Test every channel

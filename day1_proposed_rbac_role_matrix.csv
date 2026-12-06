@@ -1,0 +1,5 @@
+BusinessRole,AccessScope,UnallocatedAccess,Approval,WorkspaceRole,LiveProvisioned
+CostCenter_Analyst,One or more explicitly approved CostCenterKey(s),NO,Department owner and Finance data owner,Viewer only,NO
+Department_Manager,Approved set of departmental CostCenterKey(s),NO,Finance data owner,Viewer only,NO
+Finance_Executive,Approved enterprise-wide visible cost centers,Separate explicit approval only,Finance data owner + security owner,Viewer only (unless separately designated workspace admin),NO
+Security_Auditor,Security metadata/tests; no financial facts by default,NO,Security owner,Viewer only for dedicated audit artifact,NO

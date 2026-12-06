@@ -1,0 +1,13 @@
+RiskId,Severity,Risk,Evidence,MitigationOrAcceptanceRule,Owner,Status
+R01,Critical,No approved cost center/department master,Tags.team is not a verified department or authorized owner,No production grants until Finance signs off mapping,Finance data owner,OPEN
+R02,Critical,Tenant contains multiple teams,Tenant-only RLS would expose another team’s costs,Use source provider + billing account + subaccount + team key at fact grain,Taeyun + Gitika,DESIGN_DEFINED
+R03,High,Untagged financial charges,"10 records ($16,665.74 billed/effective) have no verified team",Keep in CC_UNALLOCATED; exclude from scoped viewer report; separately allocate only by approval,Finance data owner,OPEN
+R04,Critical,Global forecast and alerts lack cost center,Scoped viewer could see whole-cloud aggregates on other report pages,Executive-only separate secured report or rebuild forecasts/alerts per approved center,Gitika + Finance,OPEN
+R05,Critical,Unfiltered duplicate Fact or aggregated dbt views,Imported company-wide fact and unit-economics views bypass dimensional security,Only expose secured fact/center-grained aggregates to scoped viewers,Gitika,OPEN
+R06,Critical,RLS does not apply to Power BI Admin/Member/Contributor,Privileges in workspace could bypass RLS even with roles configured,Scoped users Viewer/app audience only; test published model using real viewer,Gitika + workspace administrator,OPEN
+R07,High,Missing authenticated UPN / grants,"Unknown identities, unapproved grants, expired access",Default deny; approved user-center mapping with expiry and owner sign-off,Finance + Security,OPEN
+R08,High,"Dimension labels, drillthrough and exports","Unsecured slicer list, tooltip, export, Build or external semantic connection leaks info",Inspect all report pages and downstream access routes under test users,Gitika + Taeyun,OPEN
+R09,Medium,Stable fact row identifiers,Source CSV row number is not equal to MySQL Spend_ID; data can reload in different order,Derive key from joined fact/service/tenant/tag; validate one-to-one on live rows,Gitika,OPEN
+R10,Medium,Only synthetic customer/price data,Synthetic dataset cannot validate genuine department ownership or achieved savings,Describe security as prototype pending real organization master data and live test,Project team,ACKNOWLEDGED
+R11,Medium,Key derivation drift,Different normalization or separator logic in SQL and Python could change keys,Use same four-field lowercase/trimming SHA-256 algorithm; compare key distribution,Taeyun + Gitika,OPEN
+R12,Medium,Financial totals differ across scopes,Unallocated tax and credit make scoped totals differ from global spend,Reconcile all-charge billed/effective totals; report unallocated separately,Finance + Taeyun,OPEN
