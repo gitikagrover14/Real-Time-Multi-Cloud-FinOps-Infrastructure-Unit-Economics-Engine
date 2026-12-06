@@ -1,0 +1,25 @@
+﻿Page,KPI / Visual,Definition / Calculation,Primary source,Notes / caveats
+Executive Overview,Total Billed Cost,SUM(BilledCost),dbt_fact_spend,Filter by date/provider/tenant as needed; confirm charge inclusion policy.
+Executive Overview,Total Effective Cost,SUM(EffectiveCost),dbt_fact_spend,Keep separate from billed cost.
+Executive Overview,Total List Cost,SUM(ListCost),dbt_fact_spend,Use only if meaningful for the billing records.
+Executive Overview,Cost by Cloud Provider,SUM(BilledCost) grouped by provider,dbt_fact_spend + dbt_dim_service,Verify provider attribute in service dimension.
+Executive Overview,Daily Spend Trend,Daily SUM(BilledCost) by ChargePeriodStart date,dbt_fact_spend,Separate one-time and recurring charges where relevant.
+Executive Overview,Forecasted Spend,Sum forecast values for selected forecast period,multi_quarter_daily_forecast.csv / quarterly_spending_forecast.csv,Forecast excludes one-time and monthly recurring charges per prior methodology.
+Executive Overview,Alert Count,Count of alert records by severity/type,Alert CSV outputs,Exact alert schemas and counts pending inspection.
+Tenant Analysis,Tenant Billed Cost,SUM(BilledCost) grouped by Tenant_ID / tenant name,dbt_fact_spend + dbt_dim_tenant,Confirm tenant display-name field.
+Tenant Analysis,Tenant Effective Cost,SUM(EffectiveCost) grouped by tenant,dbt_fact_spend + dbt_dim_tenant,Use for tenant cost comparison.
+Tenant Analysis,Tenant Spend Trend,Daily or monthly billed cost by tenant,dbt_fact_spend + dbt_dim_tenant,Use date slicer.
+Tenant Analysis,Tenant Service Mix,Billed cost by tenant and service,Fact + tenant/service dimensions,Supports Tenant → Service drill-down.
+Service Analysis,Service Billed Cost,SUM(BilledCost) grouped by service,dbt_fact_spend + dbt_dim_service,Confirm service-name field.
+Service Analysis,Service Effective Cost,SUM(EffectiveCost) grouped by service,dbt_fact_spend + dbt_dim_service,Compare billed and effective cost.
+Service Analysis,Provider / Service Mix,Billed cost by provider and service,Fact + dbt_dim_service,Provider attribute needs confirmation.
+Service Analysis,Charge Frequency Mix,Count or SUM(BilledCost) by ChargeFrequency,dbt_fact_spend,"Show Usage-Based, Recurring, One-Time separately."
+Resource Analysis,Resource Billed Cost,SUM(BilledCost) grouped by ResourceId,dbt_fact_spend,ResourceId has missing values in prior staging inspection.
+Resource Analysis,Resource Usage Quantity,SUM(PricingQuantity) by ResourceId and PricingUnit,dbt_fact_spend,Do not aggregate unlike units together.
+Resource Analysis,Orphan Resource Candidates,Count/list candidate records from orphaned_resource_candidates.csv,orphaned_resource_candidates.csv,Candidates only; not confirmed orphaned resources.
+Forecasting & Alerts,Quarterly Forecast,Forecast spend by quarter,quarterly_spending_forecast.csv,"Q4 2026, Q1 2027, Q2 2027 available."
+Forecasting & Alerts,Forecast vs Historical,Plot actual daily spend and forecast series,Historical daily export + forecast CSV,Check metric definitions align before comparison.
+Forecasting & Alerts,Model Validation Metrics,"Display MAE, RMSE, MAPE by model",model_validation_results.csv / documented results,Single chronological holdout; preliminary.
+Forecasting & Alerts,Spending Threshold Alerts,Alert count and details by date/severity,spending_threshold_alerts.csv,Inspect exact schema before importing.
+Forecasting & Alerts,Runaway Workload Alerts,Flagged service-level spend increases,runaway_workload_alerts.csv,"Billing proxy, not query telemetry."
+Forecasting & Alerts,Alert Severity Distribution,Count alerts by severity,Alert CSV outputs,Only if severity field exists in source files.
