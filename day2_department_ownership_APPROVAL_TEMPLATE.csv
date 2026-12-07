@@ -1,0 +1,16 @@
+CostCenterKey,ProviderName,BillingAccountId,SubAccountId,TeamTag,ApprovedDepartment,DepartmentOwnerUPN,FinanceApproverUPN,ApprovalStatus,ApprovalDate,Notes
+CC_0684511BA4F4,Google Cloud,000000-NWND00-000001,nw-ml-prod,ml-platform,,,,PENDING,,Business owner must approve before enabling RLS.
+CC_137F93A0451F,AWS,100000000000,100000000101,checkout,,,,PENDING,,Business owner must approve before enabling RLS.
+CC_27ADD3D93C92,AWS,100000000000,100000000102,ml-research,,,,PENDING,,Business owner must approve before enabling RLS.
+CC_388E52E8042E,Google Cloud,000000-NWND00-000001,nw-ml-prod,analytics,,,,PENDING,,Business owner must approve before enabling RLS.
+CC_3AD6D58F69B5,Google Cloud,000000-NWND00-000001,nw-web-edge,web,,,,PENDING,,Business owner must approve before enabling RLS.
+CC_4E9D303DD495,AWS,100000000000,100000000101,web,,,,PENDING,,Business owner must approve before enabling RLS.
+CC_4EADD49292E7,AWS,100000000000,100000000101,platform,,,,PENDING,,Business owner must approve before enabling RLS.
+CC_51EE580876CD,AWS,100000000000,100000000103,platform,,,,PENDING,,Business owner must approve before enabling RLS.
+CC_671E6B2D669A,Microsoft,80000001,/subscriptions/00000000-0000-0000-0000-0000000a0002,analytics,,,,PENDING,,Business owner must approve before enabling RLS.
+CC_84259535F417,AWS,100000000000,100000000103,checkout,,,,PENDING,,Business owner must approve before enabling RLS.
+CC_C8085C7F5C75,Microsoft,80000001,/subscriptions/00000000-0000-0000-0000-0000000a0002,platform,,,,PENDING,,Business owner must approve before enabling RLS.
+CC_DA0E8DE3FA80,AWS,100000000000,100000000101,search,,,,PENDING,,Business owner must approve before enabling RLS.
+CC_DC4F12F172A5,AWS,100000000000,100000000102,data-eng,,,,PENDING,,Business owner must approve before enabling RLS.
+CC_FB0E4671D5F7,AWS,100000000000,100000000102,analytics,,,,PENDING,,Business owner must approve before enabling RLS.
+CC_FBB06F820AAE,Microsoft,80000001,/subscriptions/00000000-0000-0000-0000-0000000a0001,analytics,,,,PENDING,,Business owner must approve before enabling RLS.

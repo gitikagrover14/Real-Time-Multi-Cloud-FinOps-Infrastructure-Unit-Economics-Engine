@@ -1,0 +1,44 @@
+{
+  "candidate_cost_center_scopes": 15,
+  "data_classification": "synthetic_finops_billing",
+  "day1_proposed_center_keys_matched": true,
+  "financial_totals_usd": {
+    "BilledCost": "332678.83",
+    "ContractedCost": "384715.51",
+    "EffectiveCost": "213887.47",
+    "ListCost": "384715.51"
+  },
+  "input_file": "focus_cleaned_2026-q3.csv",
+  "live_user_grants": 0,
+  "offline_sqlite_relationship_checks_passed": 5,
+  "power_bi_deployed": false,
+  "power_bi_imports_reviewed": "Gitika reported seven imports; published PBIX binary not validated here",
+  "power_bi_rls_tested_with_viewer": false,
+  "proposed_ownership_approvals": 0,
+  "source_columns": 26,
+  "source_rows": 4433,
+  "source_sha256": "c32627c2e75fcc1f8e5508f56c4683c7a4f1c14024c3500303f3ff571ed1f0e2",
+  "standalone_unittest_count_passed": 32,
+  "status": "LOCAL_MAPPING_READY_FOR_BUSINESS_APPROVAL",
+  "tag_status_counts": {
+    "MISSING": 10,
+    "VALID": 4423
+  },
+  "unallocated_billed_cost_usd": "16665.74",
+  "unallocated_effective_cost_usd": "16665.74",
+  "unallocated_rows": 10,
+  "unique_cost_center_dimension_members": 16,
+  "validation_checks": {
+    "all_fact_rows_have_key": true,
+    "bridge_has_one_record_per_source_row": true,
+    "cost_center_dimension_unique": true,
+    "cost_center_scope_ids_unique": true,
+    "default_access_denied": true,
+    "financial_totals_reconciled": true,
+    "no_real_users_granted": true,
+    "no_unapproved_scope_enabled": true,
+    "source_shape_correct": true,
+    "unallocated_rows_protected": true
+  },
+  "warehouse_spend_id_join_possible_from_csv_only": false
+}

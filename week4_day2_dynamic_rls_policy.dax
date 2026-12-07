@@ -1,0 +1,31 @@
+-- Proposed role name: RLS_CostCenter_Viewer
+-- APPLY THIS TABLE FILTER ON: Dim_CostCenter
+-- The two columns below MUST be typed as logical TRUE/FALSE in Power Query:
+--   Dim_CostCenter[IsProductionApproved], UserCostCenterAccess[IsActive]
+-- UserCostCenterAccess[ExpiresOn] should be Date; ApprovalStatus should be text.
+-- No real grants or production approvals are included in these files.
+
+VAR CurrentUPN = LOWER(TRIM(USERPRINCIPALNAME()))
+VAR CurrentKey = 'Dim_CostCenter'[CostCenterKey]
+RETURN
+    CurrentKey <> "CC_UNALLOCATED"
+    && 'Dim_CostCenter'[IsProductionApproved] = TRUE()
+    && COUNTROWS(
+        FILTER(
+            ALL('UserCostCenterAccess'),
+            LOWER(TRIM('UserCostCenterAccess'[UPN])) = CurrentUPN
+            && 'UserCostCenterAccess'[CostCenterKey] = CurrentKey
+            && 'UserCostCenterAccess'[ApprovalStatus] = "APPROVED"
+            && 'UserCostCenterAccess'[IsActive] = TRUE()
+            && (
+                ISBLANK('UserCostCenterAccess'[ExpiresOn])
+                || 'UserCostCenterAccess'[ExpiresOn] >= TODAY()
+            )
+        )
+    ) > 0
+
+-- Use one security role for scoped viewers; multiple roles UNION permissions.
+-- RLS applies to Viewer access, NOT workspace Admin/Member/Contributor.
+-- The filter flows Dim_CostCenter (1) -> FactSpend_Secured (*) in one direction.
+-- Unfiltered copies of fact, global forecasts, alerts, and preaggregated tables
+-- must not be in the scoped viewer model unless secured separately.

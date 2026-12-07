@@ -1,0 +1,13 @@
+TestID,Scenario,ExpectedInScopedViewer,VerificationMethod,Status
+RLS01,Unknown viewer with no entitlement,Zero financial fact rows,Power BI View as + published Viewer test,NOT_EXECUTED_IN_POWER_BI
+RLS02,All centers unapproved,Zero financial fact rows,Power BI View as,NOT_EXECUTED_IN_POWER_BI
+RLS03,Approved user/approved center,Only assigned cost-center facts,Viewer account plus billed-cost reconciliation,NOT_EXECUTED_IN_POWER_BI
+RLS04,Another team in same tenant,No cross-team financial records,Viewer with two team tags in common tenant,NOT_EXECUTED_IN_POWER_BI
+RLS05,Same team name in different tenant,No cross-tenant financial records,Viewer with two tenant scopes,NOT_EXECUTED_IN_POWER_BI
+RLS06,Inactive access entry,Zero accessible rows,Viewer with IsActive FALSE,NOT_EXECUTED_IN_POWER_BI
+RLS07,Pending/unapproved grant,Zero accessible rows,Viewer with ApprovalStatus PENDING,NOT_EXECUTED_IN_POWER_BI
+RLS08,Expired grant,Zero accessible rows,Viewer with date < TODAY(),NOT_EXECUTED_IN_POWER_BI
+RLS09,Unallocated tax and credit records,No access for scoped Viewer,Cost center CC_UNALLOCATED exclusion,NOT_EXECUTED_IN_POWER_BI
+RLS10,Unrestricted duplicate fact/aggregate/forecast tables,No unprotected financial data in scoped model,Model audit including all seven imported datasets,NOT_EXECUTED_IN_POWER_BI
+RLS11,Export/drillthrough/Build access,Only approved financial rows,Power BI published Viewer and export tests,NOT_EXECUTED_IN_POWER_BI
+RLS12,Workspace Admin/Member/Contributor,Do not rely on RLS for these identities,Workspace role review,NOT_EXECUTED_IN_POWER_BI
