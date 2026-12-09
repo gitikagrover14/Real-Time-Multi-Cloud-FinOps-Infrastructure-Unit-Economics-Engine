@@ -1,0 +1,36 @@
+{
+  "approved_production_cost_centers": 0,
+  "as_of": "2026-12-09",
+  "billed_total_usd": "332678.83",
+  "blocked_unallocated_records": 10,
+  "candidate_cost_center_scopes": 15,
+  "deployment_status": "BLOCKED_PENDING_REAL_DEPARTMENT_AND_IDENTITY_APPROVAL",
+  "dimension_members": 16,
+  "effective_total_usd": "213887.47",
+  "live_database_accessed": false,
+  "offline_demo_passed": 16,
+  "offline_demo_test_cases": 16,
+  "power_bi_role_deployed": false,
+  "power_bi_viewer_tests_executed": false,
+  "production_access_visible_rows": 0,
+  "production_user_grants": 0,
+  "source_billing_records": 4433,
+  "source_snapshot_sha256": {
+    "day2_billing_row_mapping_AUDIT_ONLY.csv": "d87d64f0efea5770bdb9397b9a8b48093ab5d017694a6fff635895e437c42575",
+    "day2_dim_cost_center_UNAPPROVED.csv": "21115c289823a37d39f99504aefdfa770cd053649d1699461addd3bd438c090b",
+    "day2_mapping_validation_results.json": "8e057a9a61b02ef8f9a266a978f152e51148b0d54bcf0fd2e743cd482381ce5a",
+    "day2_scope_to_cost_center_PROPOSED.csv": "9437213667c76c0735afd9f7384daf6d868bf2d038df8e6b173e910d70417e22",
+    "day2_user_cost_center_access_EMPTY_TEMPLATE.csv": "38363d97f311bf4852ad21652dd72e0f939938bafd40023ced45a797dbe95f06"
+  },
+  "source_validation": {
+    "checks": 12,
+    "status": "PASS"
+  },
+  "task": "Week 4 Day 3 - RBAC RLS implementation preparation and local testing",
+  "warnings": [
+    "Demonstration identities use .invalid and are not user accounts.",
+    "Day 2 source ordinals are NOT MySQL Spend_IDs.",
+    "DAX role requires typed data and a secured fact relationship.",
+    "Unrestricted fact/aggregate/forecast tables invalidate scoped security."
+  ]
+}

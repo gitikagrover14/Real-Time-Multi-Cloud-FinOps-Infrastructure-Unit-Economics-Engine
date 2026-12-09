@@ -1,0 +1,45 @@
+-- Week 4 Day 3 - DYNAMIC FINANCIAL RLS (DAX role filter)
+-- Role name: FinOps_CostCenter_Viewer
+-- APPLY THIS PREDICATE ON TABLE: 'Dim_CostCenter'
+-- Required: IsProductionApproved/IsActive must be Boolean;
+-- ApprovedOn/ExpiresOn must be Date; all other fields Text.
+-- UserCostCenterAccess is a DISCONNECTED entitlement table.
+-- IMPORTANT: Both Day 2 source files contain ZERO authorized users/centers.
+-- Expected CURRENT LIVE RESULT for every scoped Viewer: zero billing rows.
+-- Demonstration approvals in tests/fixtures are NOT FOR IMPORT INTO POWER BI.
+
+VAR CurrentPrincipal = LOWER(TRIM(USERPRINCIPALNAME()))
+VAR CurrentCostCenter = 'Dim_CostCenter'[CostCenterKey]
+RETURN
+    LEN(CurrentPrincipal) > 0
+    && NOT ISBLANK(CurrentCostCenter)
+    && CurrentCostCenter <> "CC_UNALLOCATED"
+    && 'Dim_CostCenter'[IsProductionApproved] = TRUE()
+    && 'Dim_CostCenter'[ApprovalStatus] = "APPROVED"
+    && LEN(TRIM('Dim_CostCenter'[ApprovedDepartment])) > 0
+    && COUNTROWS(
+        FILTER(
+            ALL('UserCostCenterAccess'),
+            LOWER(TRIM('UserCostCenterAccess'[UPN])) = CurrentPrincipal
+            && 'UserCostCenterAccess'[CostCenterKey] = CurrentCostCenter
+            && 'UserCostCenterAccess'[ApprovalStatus] = "APPROVED"
+            && 'UserCostCenterAccess'[IsActive] = TRUE()
+            && 'UserCostCenterAccess'[BusinessRole]
+               IN { "CostCenter_Analyst", "Department_Manager", "Finance_Executive" }
+            && LEN(TRIM('UserCostCenterAccess'[Approver])) > 0
+            && LOWER(TRIM('UserCostCenterAccess'[Approver])) <> CurrentPrincipal
+            && NOT ISBLANK('UserCostCenterAccess'[ApprovedOn])
+            && 'UserCostCenterAccess'[ApprovedOn] <= TODAY()
+            && (
+                ISBLANK('UserCostCenterAccess'[ExpiresOn])
+                || 'UserCostCenterAccess'[ExpiresOn] >= TODAY()
+            )
+        )
+    ) > 0
+
+-- All financial roles need EXPLICIT CostCenterKey grants; no finance bypass.
+-- Auditors never have financial access through this role.
+-- Do not create additional unrestricted roles on the same semantic model:
+-- multiple RLS roles grant the UNION of their permissions.
+-- Only scoped VIEWER-class Power BI users are constrained by this RLS.
+-- This predicate has not been installed or run in the PBIX.

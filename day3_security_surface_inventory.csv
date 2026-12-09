@@ -1,0 +1,8 @@
+Object,ObservedOrPotentialRisk,RequiredAction
+dbt_fact_spend,Unsecured warehouse fact if separately imported,BLOCK from scoped report or replace with secured fact
+FactSpend_Secured,Proposed secured cost-center-key fact,RLS protected through dimension; VERIFY before deployment
+dbt_dim_service / dbt_dim_tenant / dbt_dim_region,Dimension metadata and slicer members,Review display leakage; slicer tables not guaranteed pruned
+service_unit_economics / resource_unit_economics,Preaggregated cost views,BLOCK in scoped report unless rebuilt from secured fact
+historical_cloud_spending / forecast CSVs,Globally aggregated historical/forecast spending,SEPARATE executive model; not automatically RLS-secured
+spending alert / orphan candidate CSVs,Alerts / possible cost or resource identifiers,SEPARATE executive model or implement explicit scoped access
+All 5 Power BI report pages,Potentially use mixed data sources,"Audit every card, tooltip, export, drillthrough and field"

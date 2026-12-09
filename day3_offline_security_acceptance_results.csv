@@ -1,0 +1,17 @@
+test_case,principal,expected_keys,observed_keys,authorized_cost_center_keys,visible_rows,visible_billed_usd,visible_effective_usd,pass_test,fixture
+one approved center,analyst@example.invalid,CC_0684511BA4F4,CC_0684511BA4F4,1,552,24672.54,17811.18,True,SYNTHETIC_ISOLATED_DEMO
+two approved centers,manager@example.invalid,CC_0684511BA4F4;CC_137F93A0451F,CC_0684511BA4F4;CC_137F93A0451F,2,1799,38332.47,53578.68,True,SYNTHETIC_ISOLATED_DEMO
+finance must have explicit grants,finance@example.invalid,CC_0684511BA4F4;CC_137F93A0451F;CC_27ADD3D93C92,CC_0684511BA4F4;CC_137F93A0451F;CC_27ADD3D93C92,3,1891,46620.78,61866.99,True,SYNTHETIC_ISOLATED_DEMO
+auditor no financial data,auditor@example.invalid,,,0,0,0.00,0.00,True,SYNTHETIC_ISOLATED_DEMO
+inactive grant rejected,inactive@example.invalid,,,0,0,0.00,0.00,True,SYNTHETIC_ISOLATED_DEMO
+unapproved grant rejected,pending@example.invalid,,,0,0,0.00,0.00,True,SYNTHETIC_ISOLATED_DEMO
+expired grant rejected,expired@example.invalid,,,0,0,0.00,0.00,True,SYNTHETIC_ISOLATED_DEMO
+future-dated grant rejected,future@example.invalid,,,0,0,0.00,0.00,True,SYNTHETIC_ISOLATED_DEMO
+self-approved grant rejected,self@example.invalid,,,0,0,0.00,0.00,True,SYNTHETIC_ISOLATED_DEMO
+missing approver rejected,missing-approver@example.invalid,,,0,0,0.00,0.00,True,SYNTHETIC_ISOLATED_DEMO
+malformed expiry rejected,badexpiry@example.invalid,,,0,0,0.00,0.00,True,SYNTHETIC_ISOLATED_DEMO
+unapproved center rejected,unapproved@example.invalid,,,0,0,0.00,0.00,True,SYNTHETIC_ISOLATED_DEMO
+unallocated always rejected,blocked@example.invalid,,,0,0,0.00,0.00,True,SYNTHETIC_ISOLATED_DEMO
+unrecognized identity rejected,unknown@example.invalid,,,0,0,0.00,0.00,True,SYNTHETIC_ISOLATED_DEMO
+empty identity rejected,,,,0,0,0.00,0.00,True,SYNTHETIC_ISOLATED_DEMO
+UPN normalization,analyst@example.invalid,CC_0684511BA4F4,CC_0684511BA4F4,1,552,24672.54,17811.18,True,SYNTHETIC_ISOLATED_DEMO

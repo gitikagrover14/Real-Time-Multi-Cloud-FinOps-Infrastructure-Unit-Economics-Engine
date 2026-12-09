@@ -1,0 +1,15 @@
+Case,ExpectedResult,TestOwner,ActualResult,EvidenceLink,Status
+No approvals or grants,All financial rows hidden,Business owner / Gitika,,,PENDING_LIVE_TEST
+Approved Analyst,Only explicitly authorized center,Gitika + approved Viewer user,,,PENDING_LIVE_TEST
+Manager multiple grants,Only specified centers,Gitika + approved Viewer user,,,PENDING_LIVE_TEST
+Finance executive no grants,"Zero rows, no automatic bypass",Gitika + approved Viewer user,,,PENDING_LIVE_TEST
+Cross-team same tenant,No unauthorized team records,Gitika + approved Viewer user,,,PENDING_LIVE_TEST
+Cross-tenant,No access to other tenants without approval,Gitika + approved Viewer user,,,PENDING_LIVE_TEST
+Inactive or expired grant,Zero rows,Gitika + approved Viewer user,,,PENDING_LIVE_TEST
+Self-approved or unapproved entitlement,Zero rows,Gitika + approved Viewer user,,,PENDING_LIVE_TEST
+Security auditor financial report,Zero financial rows,Gitika + approved Viewer user,,,PENDING_LIVE_TEST
+CC_UNALLOCATED,Always hidden from scoped viewers,Gitika + approved Viewer user,,,PENDING_LIVE_TEST
+Resource drill-through and exports,No unauthorized data,Gitika + approved Viewer user,,,PENDING_LIVE_TEST
+Global forecast and alert pages,Hidden or separately secured,Gitika,,,PENDING_LIVE_TEST
+Workspace elevated roles,Do not count Admin/Member/Contributor as an RLS test,Gitika,,,PENDING_LIVE_TEST
+Guest principal,Test sign-in as actual guest where applicable,Gitika / identity owner,,,PENDING_LIVE_TEST

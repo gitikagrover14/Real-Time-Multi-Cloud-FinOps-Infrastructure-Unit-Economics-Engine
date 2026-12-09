@@ -1,0 +1,5 @@
+BusinessRole,FinancialAccess,PrivilegeBoundary,RequiredWorkspaceRole,LiveEnabled
+CostCenter_Analyst,Only explicitly approved scopes,Never CC_UNALLOCATED,Viewer,FALSE
+Department_Manager,Explicitly approved set of cost centers,No implied tenant-wide rights,Viewer,FALSE
+Finance_Executive,Explicit approved scope grants only,No automatic enterprise-wide bypass,Viewer for scoped report,FALSE
+Security_Auditor,None in scoped financial model,Audit metadata separate,Viewer for audit-only report,FALSE
