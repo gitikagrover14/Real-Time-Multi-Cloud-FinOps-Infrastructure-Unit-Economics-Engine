@@ -1,0 +1,31 @@
+-- Week 4 Day 4: additional defense-in-depth RLS table filter.
+-- DAX ROLE: FinOps_CostCenter_Viewer
+-- APPLY TO TABLE: UserCostCenterAccess (DISCONNECTED from fact)
+-- Must be used IN ADDITION TO the Day 3 Dim_CostCenter role filter.
+-- This limits exposure of the disconnected grants table to the current user.
+-- Filters on two tables in one role are ANDed; do not make a second permissive role.
+-- PASTE ONLY THE BOOLEAN EXPRESSION BELOW (not the comments).
+
+VAR CurrentPrincipal = LOWER(TRIM(USERPRINCIPALNAME()))
+VAR GrantPrincipal = LOWER(TRIM('UserCostCenterAccess'[UPN]))
+RETURN
+    LEN(CurrentPrincipal) > 0
+    && GrantPrincipal = CurrentPrincipal
+    && 'UserCostCenterAccess'[ApprovalStatus] = "APPROVED"
+    && 'UserCostCenterAccess'[IsActive] = TRUE()
+    && 'UserCostCenterAccess'[BusinessRole]
+         IN { "CostCenter_Analyst", "Department_Manager", "Finance_Executive" }
+    && LEN(TRIM('UserCostCenterAccess'[Approver])) > 0
+    && LOWER(TRIM('UserCostCenterAccess'[Approver])) <> CurrentPrincipal
+    && NOT ISBLANK('UserCostCenterAccess'[ApprovedOn])
+    && 'UserCostCenterAccess'[ApprovedOn] <= TODAY()
+    && (
+         ISBLANK('UserCostCenterAccess'[ExpiresOn])
+         || 'UserCostCenterAccess'[ExpiresOn] >= TODAY()
+    )
+
+-- Do not apply entitlement RLS to a connected security bridge without review.
+-- The Day 3 dimension predicate still checks center approval and explicit grants.
+-- All typed dates / Booleans must be verified in Power Query. Do not treat
+-- hidden table fields as permission barriers; verify Viewer/Build access.
+-- NOT INSTALLED OR VALIDATED IN LIVE POWER BI BY THIS PACKAGE.

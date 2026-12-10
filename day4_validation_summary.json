@@ -1,0 +1,36 @@
+{
+  "all_billed_usd": "332678.83",
+  "all_effective_usd": "213887.47",
+  "candidate_cost_centers": 15,
+  "caveats": [
+    "Local record ordinal is not MySQL Spend_ID",
+    "All positive-access demonstrations are synthetic and not for production",
+    "RLS-filtered fact must replace unrestricted fact/aggregation sources for scoped viewers",
+    "Forecast and alert outputs lack approved cost-center attribution",
+    "A passing local simulation does not establish Power BI service enforcement"
+  ],
+  "gitika_PBIX_modified": false,
+  "local_checks_passed": 42,
+  "local_checks_total": 42,
+  "multi_team_tenant_scopes": 5,
+  "mysql_live_tests_executed": false,
+  "pending_allocation_billed_usd": "16665.74",
+  "pending_allocation_rows": 10,
+  "power_bi_live_RLS_deployed": false,
+  "power_bi_viewer_tests_executed": false,
+  "real_cost_center_approvals": 0,
+  "real_user_grants": 0,
+  "security_design_checks": 22,
+  "snapshot_date": "2026-12-10",
+  "source_hashes": {
+    "day2_billing_row_mapping_AUDIT_ONLY.csv": "d87d64f0efea5770bdb9397b9a8b48093ab5d017694a6fff635895e437c42575",
+    "day2_dim_cost_center_UNAPPROVED.csv": "21115c289823a37d39f99504aefdfa770cd053649d1699461addd3bd438c090b",
+    "day2_scope_to_cost_center_PROPOSED.csv": "9437213667c76c0735afd9f7384daf6d868bf2d038df8e6b173e910d70417e22",
+    "day2_user_cost_center_access_EMPTY_TEMPLATE.csv": "38363d97f311bf4852ad21652dd72e0f939938bafd40023ced45a797dbe95f06"
+  },
+  "source_rows": 4433,
+  "synthetic_authorization_scenarios": 20,
+  "task": "Week 4 Day 4 offline security acceptance and Power BI integration preparation",
+  "unapproved_dimension_members": 16,
+  "validation_status": "PASS"
+}

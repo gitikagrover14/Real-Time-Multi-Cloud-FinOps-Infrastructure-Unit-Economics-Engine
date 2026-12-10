@@ -1,0 +1,10 @@
+DashboardPage,PotentialSurface,DispositionBeforeViewerRelease,RequiredValidation
+Executive Overview,dbt_fact_spend or alternate unrestricted fact,BLOCK,Replace with FactSpend_Secured for scoped users
+Tenant Analysis,dbt_dim_tenant and fact,CHECK,"Validate metadata member visibility, fact costs, and drill-through"
+Service Analysis,dbt_dim_service and fact,CHECK,Validate no service or provider metadata leaked through slicers
+Resource Analysis,fact ResourceId and resource_unit_economics,BLOCK,Use secured fact; remove unscoped resource aggregation
+Forecasting & Alerts,historical_cloud_spending.csv and forecast CSV,BLOCK,Executive-only semantic model unless cost-center attribution is validated
+Forecasting & Alerts,threshold / runaway / orphan candidate exports,BLOCK,"Alert files need independent RLS attribution, or exclude for scoped users"
+Any Page,service_unit_economics,BLOCK,"Recompute aggregation from secured fact, not unrestricted SQL view"
+Any Page,"ResourceId, tags, user entitlement table",CHECK,"Test Build, tooltip, export, Analyze in Excel and filtered row metadata"
+Any Page,UserCostCenterAccess,BLOCK,Disconnected table with identity-specific RLS; do not expose all grants

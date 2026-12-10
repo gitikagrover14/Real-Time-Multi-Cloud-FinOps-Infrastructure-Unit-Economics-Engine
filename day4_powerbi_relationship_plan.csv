@@ -1,0 +1,6 @@
+FromTable,FromColumn,ToTable,ToColumn,Cardinality,CrossFilter,Active,SecurityNotes,LiveStatus
+Dim_CostCenter,CostCenterKey,FactSpend_Secured,CostCenterKey,One to Many (1:*),Single,Yes,RLS Dim -> Fact,NOT_CONFIGURED
+dbt_dim_service,Service_ID,FactSpend_Secured,Service_ID,One to Many (1:*),Single,Yes,Filter fact via secured model,CHECK_IN_POWER_BI
+dbt_dim_tenant,Tenant_ID,FactSpend_Secured,Tenant_ID,One to Many (1:*),Single,Yes,Tenant metadata and drilldown need extra review,CHECK_IN_POWER_BI
+dbt_dim_region,Region_Key,FactSpend_Secured,Region_Key,One to Many (1:*),Single,Yes,Region metadata and null mapping review,CHECK_IN_POWER_BI
+UserCostCenterAccess,CostCenterKey,Dim_CostCenter,CostCenterKey,DISCONNECTED,N/A,No,RLS predicates read UPN explicitly; no filter path,NOT_CONFIGURED

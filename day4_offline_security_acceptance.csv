@@ -1,0 +1,21 @@
+TestId,Category,Principal,Scenario,ExpectedCostCenters,ObservedCostCenters,VisibleRows,VisibleBilledCostUSD,VisibleEffectiveCostUSD,Status,EvidenceType
+D4-01,SIMULATED_RLS,analyst@example.invalid,one team only,CC_137F93A0451F,CC_137F93A0451F,1247,13659.93,35767.50,PASS,LOCAL_SYNTHETIC_ONLY
+D4-02,SIMULATED_RLS,analyst@example.invalid,UPN case-insensitive,CC_137F93A0451F,CC_137F93A0451F,1247,13659.93,35767.50,PASS,LOCAL_SYNTHETIC_ONLY
+D4-03,SIMULATED_RLS,manager@example.invalid,manager with explicit two-team grants,CC_137F93A0451F;CC_4E9D303DD495,CC_137F93A0451F;CC_4E9D303DD495,1431,21607.86,43715.43,PASS,LOCAL_SYNTHETIC_ONLY
+D4-04,SIMULATED_RLS,finance@example.invalid,finance has no implicit third-team bypass,CC_137F93A0451F;CC_4E9D303DD495,CC_137F93A0451F;CC_4E9D303DD495,1431,21607.86,43715.43,PASS,LOCAL_SYNTHETIC_ONLY
+D4-05,SIMULATED_RLS,auditor@example.invalid,auditor no financial access,,,0,0,0,PASS,LOCAL_SYNTHETIC_ONLY
+D4-06,SIMULATED_RLS,unallocated@example.invalid,unallocated always hidden,,,0,0,0,PASS,LOCAL_SYNTHETIC_ONLY
+D4-07,SIMULATED_RLS,inactive@example.invalid,inactive access denied,,,0,0,0,PASS,LOCAL_SYNTHETIC_ONLY
+D4-08,SIMULATED_RLS,pending@example.invalid,pending grant denied,,,0,0,0,PASS,LOCAL_SYNTHETIC_ONLY
+D4-09,SIMULATED_RLS,expired@example.invalid,expired grant denied,,,0,0,0,PASS,LOCAL_SYNTHETIC_ONLY
+D4-10,SIMULATED_RLS,future@example.invalid,future-dated grant denied,,,0,0,0,PASS,LOCAL_SYNTHETIC_ONLY
+D4-11,SIMULATED_RLS,self@example.invalid,self-approved grant denied,,,0,0,0,PASS,LOCAL_SYNTHETIC_ONLY
+D4-12,SIMULATED_RLS,blankapprover@example.invalid,missing approver denied,,,0,0,0,PASS,LOCAL_SYNTHETIC_ONLY
+D4-13,SIMULATED_RLS,malformed@example.invalid,malformed expiry denied,,,0,0,0,PASS,LOCAL_SYNTHETIC_ONLY
+D4-14,SIMULATED_RLS,unapproved@example.invalid,unapproved center denied,,,0,0,0,PASS,LOCAL_SYNTHETIC_ONLY
+D4-15,SIMULATED_RLS,paststart@example.invalid,invalid date window denied,,,0,0,0,PASS,LOCAL_SYNTHETIC_ONLY
+D4-16,SIMULATED_RLS,stranger@example.invalid,nonlisted principal denied,,,0,0,0,PASS,LOCAL_SYNTHETIC_ONLY
+D4-17,SIMULATED_RLS,,missing UPN denied,,,0,0,0,PASS,LOCAL_SYNTHETIC_ONLY
+D4-18,SIMULATED_RLS,analyst@example.invalid,same tenant other-team cost isolated,CC_137F93A0451F,CC_137F93A0451F,1247,13659.93,35767.50,PASS,LOCAL_SYNTHETIC_ONLY
+D4-19,SIMULATED_RLS,manager@example.invalid,no cross-tenant scope leak,CC_137F93A0451F;CC_4E9D303DD495,CC_137F93A0451F;CC_4E9D303DD495,1431,21607.86,43715.43,PASS,LOCAL_SYNTHETIC_ONLY
+D4-20,SIMULATED_RLS,finance@example.invalid,no executive implicit access,CC_137F93A0451F;CC_4E9D303DD495,CC_137F93A0451F;CC_4E9D303DD495,1431,21607.86,43715.43,PASS,LOCAL_SYNTHETIC_ONLY

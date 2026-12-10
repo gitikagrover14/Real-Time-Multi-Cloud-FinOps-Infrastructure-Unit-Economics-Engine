@@ -1,0 +1,27 @@
+TestID,Area,RoleAndAction,ExpectedBehavior,ObservedResult,TestDate,Tester,EvidenceLink,Status
+PBI-01,Production default deny,Unknown Viewer identity,0 financial rows; 0 unapproved centers,,,,,PENDING_LIVE_VIEWER_TEST
+PBI-02,Production default deny,Known Viewer without approved grants,0 financial rows,,,,,PENDING_LIVE_VIEWER_TEST
+PBI-03,Controlled approval test,"Authorized analyst, one approved center",Only explicitly authorized center,,,,,PENDING_LIVE_VIEWER_TEST
+PBI-04,Controlled approval test,"Manager, two authorized team centers sharing a tenant",Exactly two centers; no sibling team data,,,,,PENDING_LIVE_VIEWER_TEST
+PBI-05,Controlled approval test,"Finance executive, limited explicit grants",Only granted centers; no blanket access,,,,,PENDING_LIVE_VIEWER_TEST
+PBI-06,User identity,Unrecognized UPN / guest identity,No rows unless exact approved identity matches,,,,,PENDING_LIVE_VIEWER_TEST
+PBI-07,Invalid grants,Inactive user grant,No rows,,,,,PENDING_LIVE_VIEWER_TEST
+PBI-08,Invalid grants,Expired user grant,No rows,,,,,PENDING_LIVE_VIEWER_TEST
+PBI-09,Invalid grants,Unapproved grant or center,No rows,,,,,PENDING_LIVE_VIEWER_TEST
+PBI-10,Invalid grants,Self-approved / missing approver,No rows,,,,,PENDING_LIVE_VIEWER_TEST
+PBI-11,Protected allocations,User attempts CC_UNALLOCATED,Always deny 10 unallocated billing records,,,,,PENDING_LIVE_VIEWER_TEST
+PBI-12,Security role,Auditor role in financial dashboard,No financial rows,,,,,PENDING_LIVE_VIEWER_TEST
+PBI-13,Cross-team isolation,"Same tenant, different team drill-down",No unauthorized team service/resource charges,,,,,PENDING_LIVE_VIEWER_TEST
+PBI-14,Cross-tenant isolation,Different provider or billing account,No unauthorized charges,,,,,PENDING_LIVE_VIEWER_TEST
+PBI-15,Page isolation,Executive Overview,No unrestricted overall cost KPI for scoped viewers,,,,,PENDING_LIVE_VIEWER_TEST
+PBI-16,Page isolation,Tenant Analysis,Secured fact only; no unauthorized tenant metadata,,,,,PENDING_LIVE_VIEWER_TEST
+PBI-17,Page isolation,Service Analysis,No unauthorized service totals or slicer leakage,,,,,PENDING_LIVE_VIEWER_TEST
+PBI-18,Page isolation,Resource Analysis,No unauthorized ResourceId or underlying-data exports,,,,,PENDING_LIVE_VIEWER_TEST
+PBI-19,Page isolation,Forecasting & Alerts,Global forecasts/alerts not visible unless independently secured,,,,,PENDING_LIVE_VIEWER_TEST
+PBI-20,Report surfaces,"Tooltip, drillthrough, export underlying, Analyze in Excel",No unscoped facts or aggregation tables,,,,,PENDING_LIVE_VIEWER_TEST
+PBI-21,Entitlement table,Viewer with Build access,Cannot enumerate other users’ UPNs or grants,,,,,PENDING_LIVE_VIEWER_TEST
+PBI-22,Workspace role,Workspace Viewer,RLS enforced with actual signed-in Viewer,,,,,PENDING_LIVE_VIEWER_TEST
+PBI-23,Workspace role,Admin / Member / Contributor,Do NOT count as RLS test; must not be assigned to scoped viewers,,,,,PENDING_LIVE_VIEWER_TEST
+PBI-24,Relationships,"CostCenter 1:* secured fact, single-direction, active",Filters propagate; unauthorized rows unavailable,,,,,PENDING_LIVE_VIEWER_TEST
+PBI-25,Multi-role union,User belongs to multiple Power BI RLS roles,No unrestricted role can broaden visibility,,,,,PENDING_LIVE_VIEWER_TEST
+PBI-26,Financial reconciliation,Authorized full-data offline control,"Raw source exactly 4,433 records; $332,678.83 billed and $213,887.47 effective. Viewer report totals are scoped and lower.",,,,,PENDING_LIVE_VIEWER_TEST
