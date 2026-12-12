@@ -1,0 +1,12 @@
+id,requirement,status,owner,required_action
+SEC-01,Cost-center ownership approval,BLOCKING,Finance and cost-center owners,Approve department ownership and all 15 proposed scopes; do not infer roles from team tags.
+SEC-02,Production identities and grants,BLOCKING,Security owner,"Populate the real entitlement table with verified user principal names, approvers, approvals and expiries."
+SEC-03,Model-level RLS implementation,BLOCKING,Gitika / Power BI owner,Activate a single dynamic RLS role on cost center and entitlement tables; verify relationship paths.
+SEC-04,26 real Viewer test cases,BLOCKING,Gitika / security reviewer,"Execute signed-in Viewer checks incl. negative access, drill-through, export and Build; attach evidence."
+SEC-05,Unrestricted data surfaces,BLOCKING,Gitika / Power BI owner,"Remove or separately secure original fact copies, unscoped aggregates, global forecasts, alerts and executive-only measures."
+DATA-01,Warehouse mapping join key,BLOCKING,Gitika / SQL owner,Create secured fact with actual MySQL Spend_ID; CSV LocalSourceRowOrdinal is NOT Spend_ID.
+FIN-01,Live cloud purchasing prices and constraints,REVIEW,FinOps/procurement,"Confirm current SKU prices, reserved-term conditions, utilization and procurement eligibility."
+FIN-02,Actual operating and revenue data,REVIEW,Finance owner,"Provide verified revenue, COGS, service attribution and migration costs before discussing actual profit margins."
+FIN-03,Reliability constraints,REVIEW,Platform owner,"Approve emergency-capacity tolerance, SLO/SLA targets, resizing limits and performance impacts."
+PROJ-01,Project scope and labeling,REVIEW,Team,"Label historical synthetic data, hypothetical savings, anomaly candidates and offline testing accurately."
+PROJ-02,Week 4 Day 5 standalone evidence,REVIEW,Team,A separate Day 5 verification package was not supplied in this handoff; use Week 2 models and Day 6 analysis as referenced evidence or attach it.

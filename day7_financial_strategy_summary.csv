@@ -1,0 +1,9 @@
+demand_profile,selection_rule,purchasing_plan,scaling_policy,cost_78d_usd,difference_vs_fixed_78d_usd,difference_vs_exact_78d_usd,emergency_provider_days,interpretation
+0.80,lowest_cost_nonoracle,mixed_aws75_azure100,lag1_buffer_10pct,27594.70,11390.95,7037.32,0,Illustrative synthetic 78-day selected AWS/Azure cohort; not realized savings
+0.80,minimum_emergency_days_then_cost,mixed_aws75_azure100,lag1_buffer_10pct,27594.70,11390.95,7037.32,0,Illustrative synthetic 78-day selected AWS/Azure cohort; not realized savings
+1.00,lowest_cost_nonoracle,mixed_aws75_azure100,lag1_buffer_10pct,33248.24,15483.82,10041.78,7,Illustrative synthetic 78-day selected AWS/Azure cohort; not realized savings
+1.00,minimum_emergency_days_then_cost,mixed_aws75_azure100,rolling7_max_buffer_10pct,34165.03,14567.03,9124.99,0,Illustrative synthetic 78-day selected AWS/Azure cohort; not realized savings
+1.20,lowest_cost_nonoracle,reference_size,lag1_buffer_10pct,39547.11,18931.36,12400.91,0,Illustrative synthetic 78-day selected AWS/Azure cohort; not realized savings
+1.20,minimum_emergency_days_then_cost,reference_size,lag1_buffer_10pct,39547.11,18931.36,12400.91,0,Illustrative synthetic 78-day selected AWS/Azure cohort; not realized savings
+spike_sep14_18,lowest_cost_nonoracle,mixed_aws75_azure100,lag1_buffer_10pct,35364.75,14654.60,9482.90,8,Illustrative synthetic 78-day selected AWS/Azure cohort; not realized savings
+spike_sep14_18,minimum_emergency_days_then_cost,reference_size,lag1_buffer_10pct,35986.33,14033.02,8861.32,2,Illustrative synthetic 78-day selected AWS/Azure cohort; not realized savings

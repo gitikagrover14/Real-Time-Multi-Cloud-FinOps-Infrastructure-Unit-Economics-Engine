@@ -1,0 +1,36 @@
+check,area,result,critical
+Expected FOCUS source rows,SOURCE,PASS,True
+Expected FOCUS source columns,SOURCE,PASS,True
+Three cloud providers,SOURCE,PASS,True
+One currency (USD),SOURCE,PASS,True
+FOCUS billed total equals locked baseline,FINANCE,PASS,True
+FOCUS effective total equals locked baseline,FINANCE,PASS,True
+Usage-only billed total equals separately defined base,FINANCE,PASS,True
+No duplicate mapping ordinals,SECURITY,PASS,True
+Mapping covers each source record,SECURITY,PASS,True
+Mapping does not claim Spend_ID,SECURITY,PASS,True
+Mapping amounts agree row-by-row (audit order only),SECURITY,PASS,True
+Every mapped row has center key,SECURITY,PASS,True
+All mapped keys occur in candidate dimension,SECURITY,PASS,True
+Cost-center dimension keys unique,SECURITY,PASS,True
+Fifteen proposed scopes,SECURITY,PASS,True
+Sixteen cost-center dimension rows including exception,SECURITY,PASS,True
+Exception center exists and is blocked,SECURITY,PASS,True
+No center approved,SECURITY,PASS,True
+No real user entitlements,SECURITY,PASS,True
+Ten unattributed records,SECURITY,PASS,True
+Unallocated BilledCost reconciles,SECURITY,PASS,True
+Unallocated EffectiveCost reconciles,SECURITY,PASS,True
+Production access remains default-denied,SECURITY,PASS,True
+All live acceptance tests still clearly pending,SECURITY,PASS,True
+Scenario scorecard has eight selected rows,SCENARIO,PASS,True
+All scenarios correctly reconciled to both comparators,SCENARIO,PASS,True
+Cost decomposition reconciles,SCENARIO,PASS,True
+Historical-demand pair present,SCENARIO,PASS,True
+Historical cost-priority model matches prior audit,SCENARIO,PASS,True
+Historical low-emergency model matches prior audit,SCENARIO,PASS,True
+Both baselines fixed to same 78-day history,SCENARIO,PASS,True
+Operational tradeoff recorded,SCENARIO,PASS,True
+92 daily order rows,UNIT_ECONOMICS,PASS,True
+Order count reconciles,UNIT_ECONOMICS,PASS,True
+No negative actual billing dates,SOURCE,PASS,True
