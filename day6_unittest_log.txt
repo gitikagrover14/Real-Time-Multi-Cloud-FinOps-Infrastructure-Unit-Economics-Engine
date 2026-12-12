@@ -1,0 +1,28 @@
+test_commitment_advantage_reconciliation (test_week4_day6_financial_optimization.FinanceDay6Tests.test_commitment_advantage_reconciliation) ... ok
+test_detect_deliberate_corruption (test_week4_day6_financial_optimization.FinanceDay6Tests.test_detect_deliberate_corruption)
+The pipeline must reject changes to the previously verified cost identities. ... ok
+test_exact_usage_benchmark_distinct (test_week4_day6_financial_optimization.FinanceDay6Tests.test_exact_usage_benchmark_distinct) ... ok
+test_fixed_peak_savings_reconcile (test_week4_day6_financial_optimization.FinanceDay6Tests.test_fixed_peak_savings_reconcile) ... ok
+test_four_demand_profiles (test_week4_day6_financial_optimization.FinanceDay6Tests.test_four_demand_profiles) ... ok
+test_historical_lowest_cost (test_week4_day6_financial_optimization.FinanceDay6Tests.test_historical_lowest_cost) ... ok
+test_implementation_sensitivity_disclosed (test_week4_day6_financial_optimization.FinanceDay6Tests.test_implementation_sensitivity_disclosed) ... ok
+test_local_checks_all_pass (test_week4_day6_financial_optimization.FinanceDay6Tests.test_local_checks_all_pass) ... ok
+test_margin_improvement_at_100k_assumed_revenue (test_week4_day6_financial_optimization.FinanceDay6Tests.test_margin_improvement_at_100k_assumed_revenue) ... ok
+test_margin_revenue_explicitly_hypothetical (test_week4_day6_financial_optimization.FinanceDay6Tests.test_margin_revenue_explicitly_hypothetical) ... ok
+test_no_genuine_company_profit_margin_claim (test_week4_day6_financial_optimization.FinanceDay6Tests.test_no_genuine_company_profit_margin_claim) ... ok
+test_no_oracles_in_candidate_scorecard (test_week4_day6_financial_optimization.FinanceDay6Tests.test_no_oracles_in_candidate_scorecard) ... ok
+test_order_count_and_period (test_week4_day6_financial_optimization.FinanceDay6Tests.test_order_count_and_period) ... ok
+test_prepared_outputs_exist (test_week4_day6_financial_optimization.FinanceDay6Tests.test_prepared_outputs_exist) ... ok
+test_purchase_cash_not_counted_as_amortized_cost (test_week4_day6_financial_optimization.FinanceDay6Tests.test_purchase_cash_not_counted_as_amortized_cost) ... ok
+test_reliability_alternative (test_week4_day6_financial_optimization.FinanceDay6Tests.test_reliability_alternative) ... ok
+test_reliability_premium (test_week4_day6_financial_optimization.FinanceDay6Tests.test_reliability_premium) ... ok
+test_row_counts (test_week4_day6_financial_optimization.FinanceDay6Tests.test_row_counts) ... ok
+test_synthetic_source_financials (test_week4_day6_financial_optimization.FinanceDay6Tests.test_synthetic_source_financials) ... ok
+test_unit_metrics_do_not_claim_attributable_unit_cost (test_week4_day6_financial_optimization.FinanceDay6Tests.test_unit_metrics_do_not_claim_attributable_unit_cost) ... ok
+test_unused_commitment_not_ignored (test_week4_day6_financial_optimization.FinanceDay6Tests.test_unused_commitment_not_ignored) ... ok
+test_usage_only_costs (test_week4_day6_financial_optimization.FinanceDay6Tests.test_usage_only_costs) ... ok
+
+----------------------------------------------------------------------
+Ran 22 tests in 0.139s
+
+OK

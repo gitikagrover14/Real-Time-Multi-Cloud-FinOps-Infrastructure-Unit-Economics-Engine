@@ -1,0 +1,7 @@
+strategy,hypothetical_one_time_implementation_cost_usd,net_modeled_difference_vs_fixed_benchmark_usd,net_modeled_difference_vs_exact_usage_benchmark_usd,emergency_provider_days,actual_implementation_cost_known,scope
+cost_priority_model,0.00,15483.82,10041.78,7,NO,one simulated 78-day window; excludes downtime/migration risks
+cost_priority_model,1000.00,14483.82,9041.78,7,NO,one simulated 78-day window; excludes downtime/migration risks
+cost_priority_model,5000.00,10483.82,5041.78,7,NO,one simulated 78-day window; excludes downtime/migration risks
+zero_emergency_model,0.00,14567.03,9124.99,0,NO,one simulated 78-day window; excludes downtime/migration risks
+zero_emergency_model,1000.00,13567.03,8124.99,0,NO,one simulated 78-day window; excludes downtime/migration risks
+zero_emergency_model,5000.00,9567.03,4124.99,0,NO,one simulated 78-day window; excludes downtime/migration risks

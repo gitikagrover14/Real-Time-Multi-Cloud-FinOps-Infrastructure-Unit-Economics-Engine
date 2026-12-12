@@ -1,0 +1,615 @@
+{
+  "status": "PASS_LOCAL_REPRODUCTION_NOT_REAL_SAVINGS_OR_LIVE_DATABASE_VERIFICATION",
+  "source_dataset": "The FinOps Desk FOCUS Q3 2026 synthetic Northwind Analytics",
+  "source_license": "CC BY 4.0",
+  "input_sha256": {
+    "focus_exercise_2026-q3.csv": "4ffabf3c733316096f496d3c9b19047d6ed5bf62a2cc3413be227f08dfc6265c",
+    "northwind_orders_2026-q3.csv": "dbf1b8d55b481941c8b92c49bb1515558252bba7029320db129181d213bf82af",
+    "week3_day5_scenario_scorecard.csv": "4965813cd89977cc81bcd2dedff3d1b075a62eb967626425c24550c59ab5a6cb"
+  },
+  "checks": [
+    {
+      "check": "FOCUS has 4433 rows",
+      "result": "PASS",
+      "evidence": "4433"
+    },
+    {
+      "check": "Original FOCUS 26-column schema",
+      "result": "PASS",
+      "evidence": "['BillingAccountId', 'SubAccountId', 'ProviderName', 'InvoiceIssuerName', 'ServiceCategory', 'ServiceName', 'RegionId', 'ChargeCategory', 'ChargeFrequency', 'ChargePeriodStart', 'ChargePeriodEnd', 'BillingPeriodStart', 'BillingPeriodEnd', 'BillingCurrency', 'ListCost', 'ContractedCost', 'BilledCost', 'EffectiveCost', 'PricingQuantity', 'PricingUnit', 'CommitmentDiscountId', 'CommitmentDiscountCategory', 'CommitmentDiscountStatus', 'ResourceId', 'Tags', 'x_Credits']"
+    },
+    {
+      "check": "All source billing currency USD",
+      "result": "PASS",
+      "evidence": ""
+    },
+    {
+      "check": "Original billed-cost total",
+      "result": "PASS",
+      "evidence": "332678.83"
+    },
+    {
+      "check": "Original effective-cost total",
+      "result": "PASS",
+      "evidence": "213887.47"
+    },
+    {
+      "check": "Original list-cost total",
+      "result": "PASS",
+      "evidence": "384715.51"
+    },
+    {
+      "check": "All categories accounted for",
+      "result": "PASS",
+      "evidence": "{'Tax': 9, 'Usage': 4418, 'Purchase': 4, 'Credit': 1, 'Adjustment': 1}"
+    },
+    {
+      "check": "Usage-only billed reconciliation",
+      "result": "PASS",
+      "evidence": "163606.49"
+    },
+    {
+      "check": "Usage-only effective reconciliation",
+      "result": "PASS",
+      "evidence": "197534.13"
+    },
+    {
+      "check": "Order file covers 92 unique daily dates",
+      "result": "PASS",
+      "evidence": ""
+    },
+    {
+      "check": "Orders dates 2026 Q3 only",
+      "result": "PASS",
+      "evidence": ""
+    },
+    {
+      "check": "All order quantities nonnegative",
+      "result": "PASS",
+      "evidence": ""
+    },
+    {
+      "check": "Q3 synthetic orders reconciled",
+      "result": "PASS",
+      "evidence": "4595393"
+    },
+    {
+      "check": "78-day synthetic orders reconciled",
+      "result": "PASS",
+      "evidence": "3979022"
+    },
+    {
+      "check": "Week 3 scenario count",
+      "result": "PASS",
+      "evidence": "72"
+    },
+    {
+      "check": "Unique scenario identity",
+      "result": "PASS",
+      "evidence": ""
+    },
+    {
+      "check": "All four demand profiles",
+      "result": "PASS",
+      "evidence": "{'spike_sep14_18', '1.00', '1.20', '0.80'}"
+    },
+    {
+      "check": "Each demand profile contains 18 scenarios",
+      "result": "PASS",
+      "evidence": ""
+    },
+    {
+      "check": "Oracle excluded from strategy choices",
+      "result": "PASS",
+      "evidence": ""
+    },
+    {
+      "check": "Scenario 01: valid nonnegative cost and emergency count",
+      "result": "PASS",
+      "evidence": ""
+    },
+    {
+      "check": "Scenario 02: valid nonnegative cost and emergency count",
+      "result": "PASS",
+      "evidence": ""
+    },
+    {
+      "check": "Scenario 03: valid nonnegative cost and emergency count",
+      "result": "PASS",
+      "evidence": ""
+    },
+    {
+      "check": "Scenario 04: valid nonnegative cost and emergency count",
+      "result": "PASS",
+      "evidence": ""
+    },
+    {
+      "check": "Scenario 05: valid nonnegative cost and emergency count",
+      "result": "PASS",
+      "evidence": ""
+    },
+    {
+      "check": "Scenario 06: valid nonnegative cost and emergency count",
+      "result": "PASS",
+      "evidence": ""
+    },
+    {
+      "check": "Scenario 07: valid nonnegative cost and emergency count",
+      "result": "PASS",
+      "evidence": ""
+    },
+    {
+      "check": "Scenario 08: valid nonnegative cost and emergency count",
+      "result": "PASS",
+      "evidence": ""
+    },
+    {
+      "check": "Scenario 09: valid nonnegative cost and emergency count",
+      "result": "PASS",
+      "evidence": ""
+    },
+    {
+      "check": "Scenario 10: valid nonnegative cost and emergency count",
+      "result": "PASS",
+      "evidence": ""
+    },
+    {
+      "check": "Scenario 11: valid nonnegative cost and emergency count",
+      "result": "PASS",
+      "evidence": ""
+    },
+    {
+      "check": "Scenario 12: valid nonnegative cost and emergency count",
+      "result": "PASS",
+      "evidence": ""
+    },
+    {
+      "check": "Scenario 13: valid nonnegative cost and emergency count",
+      "result": "PASS",
+      "evidence": ""
+    },
+    {
+      "check": "Scenario 14: valid nonnegative cost and emergency count",
+      "result": "PASS",
+      "evidence": ""
+    },
+    {
+      "check": "Scenario 15: valid nonnegative cost and emergency count",
+      "result": "PASS",
+      "evidence": ""
+    },
+    {
+      "check": "Scenario 16: valid nonnegative cost and emergency count",
+      "result": "PASS",
+      "evidence": ""
+    },
+    {
+      "check": "Scenario 17: valid nonnegative cost and emergency count",
+      "result": "PASS",
+      "evidence": ""
+    },
+    {
+      "check": "Scenario 18: valid nonnegative cost and emergency count",
+      "result": "PASS",
+      "evidence": ""
+    },
+    {
+      "check": "Scenario 19: valid nonnegative cost and emergency count",
+      "result": "PASS",
+      "evidence": ""
+    },
+    {
+      "check": "Scenario 20: valid nonnegative cost and emergency count",
+      "result": "PASS",
+      "evidence": ""
+    },
+    {
+      "check": "Scenario 21: valid nonnegative cost and emergency count",
+      "result": "PASS",
+      "evidence": ""
+    },
+    {
+      "check": "Scenario 22: valid nonnegative cost and emergency count",
+      "result": "PASS",
+      "evidence": ""
+    },
+    {
+      "check": "Scenario 23: valid nonnegative cost and emergency count",
+      "result": "PASS",
+      "evidence": ""
+    },
+    {
+      "check": "Scenario 24: valid nonnegative cost and emergency count",
+      "result": "PASS",
+      "evidence": ""
+    },
+    {
+      "check": "Scenario 25: valid nonnegative cost and emergency count",
+      "result": "PASS",
+      "evidence": ""
+    },
+    {
+      "check": "Scenario 26: valid nonnegative cost and emergency count",
+      "result": "PASS",
+      "evidence": ""
+    },
+    {
+      "check": "Scenario 27: valid nonnegative cost and emergency count",
+      "result": "PASS",
+      "evidence": ""
+    },
+    {
+      "check": "Scenario 28: valid nonnegative cost and emergency count",
+      "result": "PASS",
+      "evidence": ""
+    },
+    {
+      "check": "Scenario 29: valid nonnegative cost and emergency count",
+      "result": "PASS",
+      "evidence": ""
+    },
+    {
+      "check": "Scenario 30: valid nonnegative cost and emergency count",
+      "result": "PASS",
+      "evidence": ""
+    },
+    {
+      "check": "Scenario 31: valid nonnegative cost and emergency count",
+      "result": "PASS",
+      "evidence": ""
+    },
+    {
+      "check": "Scenario 32: valid nonnegative cost and emergency count",
+      "result": "PASS",
+      "evidence": ""
+    },
+    {
+      "check": "Scenario 33: valid nonnegative cost and emergency count",
+      "result": "PASS",
+      "evidence": ""
+    },
+    {
+      "check": "Scenario 34: valid nonnegative cost and emergency count",
+      "result": "PASS",
+      "evidence": ""
+    },
+    {
+      "check": "Scenario 35: valid nonnegative cost and emergency count",
+      "result": "PASS",
+      "evidence": ""
+    },
+    {
+      "check": "Scenario 36: valid nonnegative cost and emergency count",
+      "result": "PASS",
+      "evidence": ""
+    },
+    {
+      "check": "Scenario 37: valid nonnegative cost and emergency count",
+      "result": "PASS",
+      "evidence": ""
+    },
+    {
+      "check": "Scenario 38: valid nonnegative cost and emergency count",
+      "result": "PASS",
+      "evidence": ""
+    },
+    {
+      "check": "Scenario 39: valid nonnegative cost and emergency count",
+      "result": "PASS",
+      "evidence": ""
+    },
+    {
+      "check": "Scenario 40: valid nonnegative cost and emergency count",
+      "result": "PASS",
+      "evidence": ""
+    },
+    {
+      "check": "Scenario 41: valid nonnegative cost and emergency count",
+      "result": "PASS",
+      "evidence": ""
+    },
+    {
+      "check": "Scenario 42: valid nonnegative cost and emergency count",
+      "result": "PASS",
+      "evidence": ""
+    },
+    {
+      "check": "Scenario 43: valid nonnegative cost and emergency count",
+      "result": "PASS",
+      "evidence": ""
+    },
+    {
+      "check": "Scenario 44: valid nonnegative cost and emergency count",
+      "result": "PASS",
+      "evidence": ""
+    },
+    {
+      "check": "Scenario 45: valid nonnegative cost and emergency count",
+      "result": "PASS",
+      "evidence": ""
+    },
+    {
+      "check": "Scenario 46: valid nonnegative cost and emergency count",
+      "result": "PASS",
+      "evidence": ""
+    },
+    {
+      "check": "Scenario 47: valid nonnegative cost and emergency count",
+      "result": "PASS",
+      "evidence": ""
+    },
+    {
+      "check": "Scenario 48: valid nonnegative cost and emergency count",
+      "result": "PASS",
+      "evidence": ""
+    },
+    {
+      "check": "Scenario 49: valid nonnegative cost and emergency count",
+      "result": "PASS",
+      "evidence": ""
+    },
+    {
+      "check": "Scenario 50: valid nonnegative cost and emergency count",
+      "result": "PASS",
+      "evidence": ""
+    },
+    {
+      "check": "Scenario 51: valid nonnegative cost and emergency count",
+      "result": "PASS",
+      "evidence": ""
+    },
+    {
+      "check": "Scenario 52: valid nonnegative cost and emergency count",
+      "result": "PASS",
+      "evidence": ""
+    },
+    {
+      "check": "Scenario 53: valid nonnegative cost and emergency count",
+      "result": "PASS",
+      "evidence": ""
+    },
+    {
+      "check": "Scenario 54: valid nonnegative cost and emergency count",
+      "result": "PASS",
+      "evidence": ""
+    },
+    {
+      "check": "Scenario 55: valid nonnegative cost and emergency count",
+      "result": "PASS",
+      "evidence": ""
+    },
+    {
+      "check": "Scenario 56: valid nonnegative cost and emergency count",
+      "result": "PASS",
+      "evidence": ""
+    },
+    {
+      "check": "Scenario 57: valid nonnegative cost and emergency count",
+      "result": "PASS",
+      "evidence": ""
+    },
+    {
+      "check": "Scenario 58: valid nonnegative cost and emergency count",
+      "result": "PASS",
+      "evidence": ""
+    },
+    {
+      "check": "Scenario 59: valid nonnegative cost and emergency count",
+      "result": "PASS",
+      "evidence": ""
+    },
+    {
+      "check": "Scenario 60: valid nonnegative cost and emergency count",
+      "result": "PASS",
+      "evidence": ""
+    },
+    {
+      "check": "Scenario 61: valid nonnegative cost and emergency count",
+      "result": "PASS",
+      "evidence": ""
+    },
+    {
+      "check": "Scenario 62: valid nonnegative cost and emergency count",
+      "result": "PASS",
+      "evidence": ""
+    },
+    {
+      "check": "Scenario 63: valid nonnegative cost and emergency count",
+      "result": "PASS",
+      "evidence": ""
+    },
+    {
+      "check": "Scenario 64: valid nonnegative cost and emergency count",
+      "result": "PASS",
+      "evidence": ""
+    },
+    {
+      "check": "Scenario 65: valid nonnegative cost and emergency count",
+      "result": "PASS",
+      "evidence": ""
+    },
+    {
+      "check": "Scenario 66: valid nonnegative cost and emergency count",
+      "result": "PASS",
+      "evidence": ""
+    },
+    {
+      "check": "Scenario 67: valid nonnegative cost and emergency count",
+      "result": "PASS",
+      "evidence": ""
+    },
+    {
+      "check": "Scenario 68: valid nonnegative cost and emergency count",
+      "result": "PASS",
+      "evidence": ""
+    },
+    {
+      "check": "Scenario 69: valid nonnegative cost and emergency count",
+      "result": "PASS",
+      "evidence": ""
+    },
+    {
+      "check": "Scenario 70: valid nonnegative cost and emergency count",
+      "result": "PASS",
+      "evidence": ""
+    },
+    {
+      "check": "Scenario 71: valid nonnegative cost and emergency count",
+      "result": "PASS",
+      "evidence": ""
+    },
+    {
+      "check": "Scenario 72: valid nonnegative cost and emergency count",
+      "result": "PASS",
+      "evidence": ""
+    },
+    {
+      "check": "Historical AWS commitment effective cost",
+      "result": "PASS",
+      "evidence": ""
+    },
+    {
+      "check": "Historical Azure commitment effective cost",
+      "result": "PASS",
+      "evidence": ""
+    },
+    {
+      "check": "Historical combined illustrative cost advantage",
+      "result": "PASS",
+      "evidence": ""
+    },
+    {
+      "check": "Eight decision outcomes",
+      "result": "PASS",
+      "evidence": ""
+    },
+    {
+      "check": "Reproduce historical-demand low-cost strategy",
+      "result": "PASS",
+      "evidence": ""
+    },
+    {
+      "check": "Reproduce conservative historical-demand strategy",
+      "result": "PASS",
+      "evidence": ""
+    },
+    {
+      "check": "Seven emergency provider-day elimination price",
+      "result": "PASS",
+      "evidence": "916.79"
+    },
+    {
+      "check": "Illustrative revenue grid populated",
+      "result": "PASS",
+      "evidence": ""
+    },
+    {
+      "check": "Hypothetical implementation cost grid populated",
+      "result": "PASS",
+      "evidence": ""
+    }
+  ],
+  "number_of_checks_passed": 100,
+  "input_counts": {
+    "billing_rows": 4433,
+    "billing_columns": 26,
+    "order_rows": 92,
+    "scenario_rows": 72,
+    "nonoracle_rows": 60
+  },
+  "actual_synthetic_source_financials_usd": {
+    "billed": "332678.83",
+    "effective": "213887.47",
+    "list": "384715.51",
+    "usage_billed": "163606.49",
+    "usage_effective": "197534.13"
+  },
+  "source_category_counts": {
+    "Tax": 9,
+    "Usage": 4418,
+    "Purchase": 4,
+    "Credit": 1,
+    "Adjustment": 1
+  },
+  "order_context": {
+    "q3_orders": 4595393,
+    "evaluation_78d_orders": 3979022
+  },
+  "historical_commitment_summary": [
+    {
+      "provider": "AWS",
+      "covered_ondemand_list_proxy_usd": "46950.00",
+      "covered_used_effective_cost_usd": "33803.00",
+      "unused_commitment_effective_cost_usd": "3917.00",
+      "total_commitment_effective_cost_usd": "37720.00",
+      "q3_illustrative_advantage_usd": "9230.00",
+      "advantage_pct": "19.66",
+      "purchase_cash_billed_usd_NOT_ADDITIVE": "149650.00",
+      "used_records": 911,
+      "unused_records": 47,
+      "purchase_records": 1
+    },
+    {
+      "provider": "Microsoft",
+      "covered_ondemand_list_proxy_usd": "5086.68",
+      "covered_used_effective_cost_usd": "3069.00",
+      "unused_commitment_effective_cost_usd": "0.00",
+      "total_commitment_effective_cost_usd": "3069.00",
+      "q3_illustrative_advantage_usd": "2017.68",
+      "advantage_pct": "39.67",
+      "purchase_cash_billed_usd_NOT_ADDITIVE": "3069.00",
+      "used_records": 276,
+      "unused_records": 0,
+      "purchase_records": 3
+    }
+  ],
+  "historical_demand_strategy": {
+    "cost_priority": {
+      "demand_profile": "1.00",
+      "selection_rule": "lowest_cost_nonoracle",
+      "purchasing_plan": "mixed_aws75_azure100",
+      "scaling_policy": "lag1_buffer_10pct",
+      "simulation_cost_78d_usd": "33248.24",
+      "fixed_capacity_all_ondemand_benchmark_78d_usd": "48732.06",
+      "exact_usage_all_ondemand_benchmark_78d_usd": "43290.02",
+      "modeled_difference_vs_fixed_capacity_usd": "15483.82",
+      "modeled_difference_vs_fixed_capacity_pct": "31.77",
+      "modeled_difference_vs_exact_usage_usd": "10041.78",
+      "modeled_difference_vs_exact_usage_pct": "23.20",
+      "purchasing_component_vs_fixed_capacity_usd": "11035.20",
+      "scaling_component_vs_same_plan_fixed_usd": "4448.62",
+      "emergency_provider_days": 7,
+      "resizing_operations": 22,
+      "scope": "78d synthetic selected AWS/Azure cohort; not realized invoice savings"
+    },
+    "minimum_emergency": {
+      "demand_profile": "1.00",
+      "selection_rule": "minimum_emergency_days_then_cost",
+      "purchasing_plan": "mixed_aws75_azure100",
+      "scaling_policy": "rolling7_max_buffer_10pct",
+      "simulation_cost_78d_usd": "34165.03",
+      "fixed_capacity_all_ondemand_benchmark_78d_usd": "48732.06",
+      "exact_usage_all_ondemand_benchmark_78d_usd": "43290.02",
+      "modeled_difference_vs_fixed_capacity_usd": "14567.03",
+      "modeled_difference_vs_fixed_capacity_pct": "29.89",
+      "modeled_difference_vs_exact_usage_usd": "9124.99",
+      "modeled_difference_vs_exact_usage_pct": "21.08",
+      "purchasing_component_vs_fixed_capacity_usd": "11035.20",
+      "scaling_component_vs_same_plan_fixed_usd": "3531.83",
+      "emergency_provider_days": 0,
+      "resizing_operations": 1,
+      "scope": "78d synthetic selected AWS/Azure cohort; not realized invoice savings"
+    },
+    "premium_to_remove_emergency_days_usd": "916.79"
+  },
+  "dataset_warnings": [
+    "Cash purchases and accrual/amortized commitment EffectiveCost must NOT be added together",
+    "Actual revenue, gross profit, net profit, and implementation costs are unavailable; margin grid is hypothetical cloud-only contribution only",
+    "Simulation refers to AWS/Azure selected cohort and a 78-day evaluation, not Q3 all-charge billing or future quarters",
+    "Perfect-information oracle scenarios are excluded from implementable choices",
+    "Order count is whole-company synthetic volume, not verified attribution to AWS/Azure simulated cohort",
+    "Power BI aggregation must not bypass cost-center row-level security or silently present global scenario totals as tenant-scoped",
+    "No real cloud SKU pricing, commitments cancellation options, infrastructure utilization, physical capacity, or service-level data were supplied",
+    "No live MySQL, dbt, or Power BI model was executed as part of this package"
+  ]
+}

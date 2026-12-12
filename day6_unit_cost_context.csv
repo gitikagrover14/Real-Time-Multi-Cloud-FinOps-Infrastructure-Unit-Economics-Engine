@@ -1,0 +1,6 @@
+measure,window,numerator_usd,order_denominator,usd_per_order,cost_basis,interpretation
+Q3 all-charge billed cost per Northwind order,92d Q3,332678.83,4595393,0.072394,FOCUS BilledCost all charges,descriptive ratio; no invoice-to-order mapping
+Q3 all-charge effective cost per Northwind order,92d Q3,213887.47,4595393,0.046544,FOCUS EffectiveCost all charges,descriptive ratio; includes different accounting treatment
+78d modeled fixed-capacity cohort benchmark cost per Northwind order,78d Jul15–Sep30,48732.06,3979022,0.012247,hypothetical fixed-peak all on-demand capacity proxy,NOT actual cost per customer order; cohort-to-order attribution unverified
+78d modeled selected-cohort cost per Northwind order: lowest_cost_nonoracle,78d Jul15–Sep30,33248.24,3979022,0.008356,hypothetical selected AWS/Azure pricing/capacity proxy,NOT actual cost per customer order; eligible workload ↔ order attribution unverified
+78d modeled selected-cohort cost per Northwind order: minimum_emergency_days_then_cost,78d Jul15–Sep30,34165.03,3979022,0.008586,hypothetical selected AWS/Azure pricing/capacity proxy,NOT actual cost per customer order; eligible workload ↔ order attribution unverified

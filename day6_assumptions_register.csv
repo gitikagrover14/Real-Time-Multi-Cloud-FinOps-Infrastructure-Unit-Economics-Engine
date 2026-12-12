@@ -1,0 +1,20 @@
+parameter,value_or_condition,classification,source_or_reason,handling_or_limit
+Q3 billing period,2026-07-01 through 2026-09-30,Observed synthetic period,FOCUS source CSV,92 days only
+Scenario evaluation period,2026-07-15 through 2026-09-30,Model design,Week 3 Day 4-5 scripts and outputs,78 days after calibration
+Cloud providers in optimization,Selected AWS and Azure eligible cohorts,Model scope,Week 3 purchasing/scaling model,Google Cloud and unrelated costs excluded
+All-charge historical billed total USD,332678.83,Source calculation,FOCUS BilledCost,Not an optimization benchmark
+Usage-only historical billed total USD,163606.49,Source calculation,FOCUS ChargeCategory Usage,Gitika forecast measure; different scope from optimization
+Commitment historical cost basis,EffectiveCost Used + Unused,Observed synthetic accounting,FOCUS CommitmentDiscountStatus,Do not add purchase cash again
+Fixed capacity counterfactual,Always-on peak-capacity on-demand proxy,Assumed model benchmark,Week 3 scenario scorecard,Not an actual provider invoice
+Exact-usage counterfactual,Synthetic ListCost equivalent for exact demand,Assumed model benchmark,Week 3 scenario scorecard,No real AWS or Azure rate card
+AWS commitment candidate fraction,0.75 or 1.00,Illustrative option,Week 3 model grid,Existing annual prepayment cannot be assumed resizeable
+Azure commitment candidate fraction,1.00,Illustrative option,Week 3 model grid,Future procurement rights require approval
+Emergency price multiplier,1.25,Model assumption,Week 3 scaling model,Not an actual provider tariff
+Previous-day scaling buffer,10 percent,Model assumption,Week 3 scaling model,No measured capacity service-level requirement
+Resizing overhead,2 percent of capacity changes,Model assumption,Week 3 scaling model,Not a measured migration expense
+Actual 78-day Northwind orders,3979022,Synthetic source calculation,Northwind daily orders CSV,No attribution of these orders to modeled AWS/Azure cohort
+Hypothetical 78-day revenue USD,"60000;100000;150000",Illustrative only,Revenue not in supplied data,NOT actual company sales
+Hypothetical one-time implementation cost USD,"0;1000;5000",Illustrative only,Migration expenses not in supplied data,NOT actual deployment costs
+Enterprise profit margin,UNAVAILABLE,Unsupported,No revenue or complete cost of goods sold,Do not report actual profit margin
+Cost center allocation of scenario outputs,UNAVAILABLE,Unsupported,No approved per-cost-center workload model,Do not bypass Power BI RLS
+Future forecast integration,Relative demand stress indices only,Assumption bridge,Gitika forecast usage-only billed-cost scope,Do not add or subtract forecast dollars against scenario dollars

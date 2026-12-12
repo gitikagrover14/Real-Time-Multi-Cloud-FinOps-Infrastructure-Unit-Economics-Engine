@@ -1,0 +1,3 @@
+provider,covered_ondemand_list_proxy_usd,covered_used_effective_cost_usd,unused_commitment_effective_cost_usd,total_commitment_effective_cost_usd,q3_illustrative_advantage_usd,advantage_pct,purchase_cash_billed_usd_NOT_ADDITIVE,used_records,unused_records,purchase_records
+AWS,46950.00,33803.00,3917.00,37720.00,9230.00,19.66,149650.00,911,47,1
+Microsoft,5086.68,3069.00,0.00,3069.00,2017.68,39.67,3069.00,276,0,3

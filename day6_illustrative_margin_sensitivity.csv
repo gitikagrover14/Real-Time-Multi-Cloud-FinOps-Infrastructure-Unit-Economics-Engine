@@ -1,0 +1,13 @@
+hypothetical_78d_revenue_usd,policy,model_cohort_cost_78d_usd,illustrative_cloud_only_contribution_usd,illustrative_cloud_only_contribution_margin_pct,difference_in_margin_vs_fixed_capacity_percentage_points,revenue_actual_or_observed,excludes_all_other_business_expenses
+60000.00,fixed_capacity_all_ondemand,48732.06,11267.94,18.78,0.00,NO — hypothetical amount,YES
+60000.00,exact_usage_all_ondemand,43290.02,16709.98,27.85,9.07,NO — hypothetical amount,YES
+60000.00,cost_priority_model,33248.24,26751.76,44.59,25.81,NO — hypothetical amount,YES
+60000.00,zero_emergency_model,34165.03,25834.97,43.06,24.28,NO — hypothetical amount,YES
+100000.00,fixed_capacity_all_ondemand,48732.06,51267.94,51.27,0.00,NO — hypothetical amount,YES
+100000.00,exact_usage_all_ondemand,43290.02,56709.98,56.71,5.44,NO — hypothetical amount,YES
+100000.00,cost_priority_model,33248.24,66751.76,66.75,15.48,NO — hypothetical amount,YES
+100000.00,zero_emergency_model,34165.03,65834.97,65.83,14.57,NO — hypothetical amount,YES
+150000.00,fixed_capacity_all_ondemand,48732.06,101267.94,67.51,0.00,NO — hypothetical amount,YES
+150000.00,exact_usage_all_ondemand,43290.02,106709.98,71.14,3.63,NO — hypothetical amount,YES
+150000.00,cost_priority_model,33248.24,116751.76,77.83,10.32,NO — hypothetical amount,YES
+150000.00,zero_emergency_model,34165.03,115834.97,77.22,9.71,NO — hypothetical amount,YES

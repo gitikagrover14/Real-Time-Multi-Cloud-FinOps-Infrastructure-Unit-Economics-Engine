@@ -1,0 +1,9 @@
+metric,value,unit,coverage,source,security
+Actual Q3 billed cost,332678.83,USD,"all providers, 92d, all charges",FOCUS BilledCost,respect approved RLS; raw global figure for authorized executives only
+Actual Q3 effective cost,213887.47,USD,"all providers, 92d, all charges",FOCUS EffectiveCost,respect approved RLS; raw global figure for authorized executives only
+Synthetic selected-cohort fixed baseline,48732.06,USD,"AWS+Azure selected workloads, 78d",Week 3 Day 5 model,do not treat as tenant-level RLS-ready
+Synthetic selected-cohort cost-priority strategy,33248.24,USD,"AWS+Azure selected workloads, 78d",Week 3 Day 5 model,do not expose to unauthorized tenants as though filtered
+Modeled difference vs fixed-capacity baseline,15483.82,USD,"AWS+Azure selected workloads, 78d",Week 3 Day 5 model,"global research scenario only, no approved per-cost-center breakdown"
+Modeled difference vs exact-usage baseline,10041.78,USD,"AWS+Azure selected workloads, 78d",Week 3 Day 5 model,"global research scenario only, no approved per-cost-center breakdown"
+Cost to remove seven emergency provider-days,916.79,USD,"AWS+Azure selected workloads, 78d historical-demand replay",Week 3 Day 5 model,global research scenario only
+Actual profit margin,UNAVAILABLE,percent,no revenue or total operating costs in supplied data,not observed,never derive from billing alone
